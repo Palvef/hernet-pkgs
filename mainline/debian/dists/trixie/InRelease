@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Tue, 01 Dec 2026 20:56:40 +0000
+Date: Thu, 03 Dec 2026 02:05:58 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: trixie
@@ -22,15 +22,15 @@ SHA512:
  aa99bc3f143f039f5b0a952140f01745547cae1345bd8369e572a88ae1ca7f05d7712717b9fb6ab418c73d0699f10c7f7000ff2df0dfddc62165386fae25546c            11768 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsPNIgACgkQtWh7jQGC
-sxJKSwv/VndmExb2PcPcQyt1MmT3WBDWByT5zbYnUWPZ+DSp9kcNTSDRPf9H90/v
-VbNtYnZaAGDGNNIcl5c/MtVnuejZhUCig0wlYhODiHACZDwDDeT3MjmEB3Aw8DrN
-2lgB/4eD0Ukjotg8OfgU+L0doaR6or4mIW+pnwwjC3JkWjPVebOXM/Ih1j67pz8t
-BfdaqVmjTw8NQA9Lc+I8gRhyZ/mnc316UkdDBkMoaDWtHpDj+kXBolU7Ng6bscOS
-Kexdke04QxAavVCdTvm5dibIPZtkH8pToYT+tTQR148Nd1FQBIuVrc7YZGpmk8P+
-HT0BLQPViitRgnXNcVkXvUbA/WM83J46KHBEVMiDFpGy1JzJrgxfMsr30hv/W3W9
-E4w9dJ1OCws5oi1Jca6yNP023Jzxtb5OqSF/pyHt+J3P2xCGygZO+4PNBpdY1Mqb
-zXornnJ4b8bxRgHGEZyDCus3N6HiE0k35Lt/M5QJK2z1tbe6xnna1PXKrUytTJU+
-q1hXMmw4
-=TjJe
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsQzoYACgkQtWh7jQGC
+sxIFuAwAoq57Fm287NC0ds9dOEBK8SZ4RnVs9+owMMyJykPGQqrIq7pfh4iu5AiJ
+vvepQDRgMON87wdLzqrDHVD6p2o5zxPGozgjcp9BojsNhKd2mJyMym5NwXyWqgUS
+NDUiXbZCKZBzOr1FboQF2CRzI5/Lzby4nit/yfNdwhRh3iFAgXzqAxg//cPfhPDy
+Vhu2IfR5Hb2xAT1NS8LqB2TKDNW9P7+U8yIglfYrPWdT/gOiTMBBkX24XQ0e2Vkr
+Az1x3fW9rAgPXezx8GmwWhDvwJdvvYKD+AFgq0ZehVczvorOiUiUgF5j2lAkI/58
+7R4fcWf/Fkku80HMwJTxXrOILSbiuiLz1i4Dy9heOffm/1v6GguHT0PmSD68eT0I
+6BHeWX6UyjJP6Lz63UmqNfym5bxjaRcfSqhHmMyy41XsACyoJLvDIXtYdquy5yab
+2l3ZoIOwMg4lMXDH7elNToexfLS9SnQMuTvgrBqqvZ1lNHI3tKSB5O/5Rm+H3utl
+wx7s5PRI
+=5cXM
 -----END PGP SIGNATURE-----
