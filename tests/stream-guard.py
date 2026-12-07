@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Slow Stream consumers must preserve HTTP responsiveness and bounded memory."""
-import socket,threading,subprocess,tempfile,pathlib,time,http.client,os,json
+import socket,threading,subprocess,tempfile,pathlib,time,http.client,os,json,signal
 
 def port():
  with socket.socket() as s:s.bind(('127.0.0.1',0));return s.getsockname()[1]
@@ -29,7 +29,7 @@ user root;worker_processes 1;pid {w}/pid;error_log {w}/error.log notice;
 events{{worker_connections 128;}} http{{access_log off;server{{listen 127.0.0.1:{http_port};location /{{return 200 "ok";}}}}}}
 stream{{map $server_port $guard_limit {{{limited} 17;default 0;}} js_import flow from {w}/flow.njs;server{{listen 127.0.0.1:{front};js_filter flow.filter;proxy_buffer_size 16k;proxy_pass 127.0.0.1:{back};}} server{{listen 127.0.0.1:{limited};js_filter flow.filter;proxy_pass 127.0.0.1:{back};}}}}
 ''')
-  p=subprocess.Popen(['nginx','-c',str(w/'nginx.conf'),'-g','daemon off;'],stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+  p=subprocess.Popen(['nginx','-c',str(w/'nginx.conf'),'-g','daemon off;'],stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,start_new_session=True)
   client=None
   try:
    for _ in range(100):
@@ -73,5 +73,6 @@ stream{{map $server_port $guard_limit {{{limited} 17;default 0;}} js_import flow
   finally:
    stop.set()
    if client:client.close()
-   serv.close();subprocess.run(['pkill','-KILL','-P',str(p.pid)],stderr=subprocess.DEVNULL)
-   p.kill();p.wait(timeout=5)
+   serv.close()
+   if p.poll() is None:os.killpg(p.pid,signal.SIGKILL)
+   p.wait(timeout=5)
