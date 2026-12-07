@@ -31,6 +31,8 @@ Configure `load_module /usr/lib/nginx/ha-modules/active/<module>.so;` in the mai
 
 The website provides directory indexes, `install.txt`, and `lua-dependencies.txt` containing package download URLs. All module sets must pass installation and live module tests before publication. Original sources are pinned in `sources.json` and `rtmp-sources.json`; NGINX source signatures and official APT signatures are verified during builds. An incompatible patch fails the build and prevents publishing an incomplete set.
 
+Stream njs adds `s.on('downstreamGuard', (bytes, last) => allowedBytes)` for synchronous byte checks without copying the payload. Return an integer from zero to `bytes` (or `undefined` for all bytes). A partial allowance forwards exactly that prefix and closes the upstream after flushing; exceptions reject the chunk. Sending data or returning a Promise in a guard is rejected. Original Stream buffers retain native backpressure. This interface uses the njs engine built by this repository.
+
 ## Actions settings
 
 - Secrets: `APT_SIGNING_KEY`, optional `APT_SIGNING_PASSPHRASE`.
