@@ -67,6 +67,7 @@ jobs:
     permissions:
       contents: write
       pages: write
+      actions: read
       id-token: write
     environment:
       name: github-pages
@@ -107,5 +108,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      - name: Wait for Pages artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for attempt in $(seq 1 15); do
+            count=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length') || count=0
+            if [ "$count" -gt 0 ]; then exit 0; fi
+            sleep 2
+          done
+          echo 'Pages artifact metadata did not become visible' >&2
+          exit 1
       - uses: actions/deploy-pages@v4
         id: deploy
