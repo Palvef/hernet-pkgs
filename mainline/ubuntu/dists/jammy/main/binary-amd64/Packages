@@ -13,6 +13,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-lua-libraries-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: libc6 (>= 2.14)
+Filename: pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 196008
+MD5sum: 0daf32117a3a414bbf557299fdbff6f3
+SHA1: 3638a9f1facb54d2dd5a6c28c7b4e7d8662b175a
+SHA256: 0d81a850c7d51bb6ba318db4a984dbde59563bb2c1c60702ac8085b453bba652
+SHA512: da8b5ba9bbe3cf6d1f71069ef8c1fefe073ecb70d164fbc91b3eedfd8f2de0c3acfea46fbbfb3fcdfcfeebd78fd6ce8d5b2a7b5752e8de91d751687315416cd5
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-lua-libraries-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: libc6 (>= 2.14)
@@ -74,6 +87,19 @@ MD5sum: 1b2822d217ca893bbaaf8122a61934c4
 SHA1: da9851045688bb43362fb2d9557f3ecf6867ff63
 SHA256: ce2e0c3c7efa00332a19c7860673e61e0b66c25cee442d0dbb083309c91a07b7
 SHA512: bd5f0dbdba454fc9e819c3232c7072ee690a7671e789b4d44d32b9470f50a50176ba121b849d2db6931f00c6d0b1771a5dbc4d5799d82e97cc593779a2031235
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-fancyindex-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.33)
+Filename: pool/nginx-module-fancyindex-ha/jammy/nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 131202
+MD5sum: 2efd3a8a39bba7b457d6a4fe27042cd5
+SHA1: 1472f72861fe828227c123d591b7f68d9693c75f
+SHA256: a4bf09f8335d2e6d56b67d1b0875deaee5e3d79de763075177960fa02a35327b
+SHA512: 9897b5eabdd7f694971a3602a433db56ad12bb9201029001584023ad539a2dba03850fd1abdc2f8843db514b9604e0af9ece2a2d67c666f5cf5c72710a09453a
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-fancyindex-ha
@@ -143,6 +169,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-http-geoip2-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Filename: pool/nginx-module-http-geoip2-ha/jammy/nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 121370
+MD5sum: 3904d81d7ed485d48bf53d1c224b3e94
+SHA1: 04bdd75c1e4ebe480132eb68554395fa184ed74b
+SHA256: 92eb1433d3b696e263a75cc29cd2f6923a6a80f4a3b91816789aa171de502de7
+SHA512: 9c8a25a4f2ec482a05728f1138a1c5bcaf121784f80ee20b084f82451af34f668e2aa679e88a229abe03e4ace9f4a122219f9ab5544e9c51034822e5594bdb61
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-http-geoip2-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~jammy), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
@@ -204,6 +243,19 @@ MD5sum: d83987791c4782c5e625a6f2f9e93ac3
 SHA1: e700a1961a4d6feac5df3b201e9ec93f1189a840
 SHA256: a79d49c130b77a6dac630f5fb5a675a6e2e40d1c9ca52e12725386cb6dc4ec53
 SHA512: 5b282a9744e022dd7de48e38c5ad2ecb52c5041af2bf8ff3267896a6656e6abc1ce848034dabbb1ca19e0edc6785fecc5aaf1eb2a570eae221d5f78d72b406d7
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-http-njs-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.35), libxml2 (>= 2.7.4)
+Filename: pool/nginx-module-http-njs-ha/jammy/nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 1760436
+MD5sum: cc23d513e45b56753bb22a1bf887a3a3
+SHA1: 7b8a7fdfebb86b2bf68e722ba6e614b5a12e149d
+SHA256: a7490ffdf4c542123199af693cf302ce3f6316a5bfaa55894c9e39f646a505f5
+SHA512: 26b7dfee39105f307eea834b557cfc714033eba7183dbbee0ad0fa6f08cc945dd37643562c085915da4df0121cb5f7fc30a45d31a86ebb3a6b0959709eeba0ca
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-http-njs-ha
@@ -273,6 +325,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-lua-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.33), libluajit-5.1-2 (>= 2.0.4+dfsg), nginx-module-ndk-ha (= 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3), nginx-lua-libraries-ha (= 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3)
+Filename: pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 917554
+MD5sum: 624879d41c1f4a9d2f8016e8e3031e2f
+SHA1: b2d9b2ea950d63eeec63ff17ba66ea9bf0e3f4c1
+SHA256: bfbdf8140b071949f811300d08e5227cc70aa9440180823d25de4ebdd1593fde
+SHA512: 8ae9129e5dee0440f5daf6691b81d89f311e30096c503e12772672eb8c0a5d2da319f7c4438ac21ba630eada0a684c1824567f07ce0194570acf28d5ebb262b8
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-lua-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~jammy), libc6 (>= 2.33), libluajit-5.1-2 (>= 2.0.4+dfsg), nginx-module-ndk-ha (= 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1), nginx-lua-libraries-ha (= 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1)
@@ -334,6 +399,19 @@ MD5sum: 65b2f008c5df0f3d7714b533c5cdbf3f
 SHA1: 4beea8d70f07eb904ab9f5870bdb6d2b5e98ab8f
 SHA256: 4984b77b3ce1061e618374f8435d9274312636ada3be05e33f17f209b52cdea2
 SHA512: 28ae8d3b8feccd7cdff461dbc089f5c29a6505cee6c61e517a16177669c71ae9fe99df3b5ff343faea9d237aaf777bb168518fac6578167d9ef49bc1249c9ee5
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-ndk-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.4)
+Filename: pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 118414
+MD5sum: 5f7eb4031d86dbda718a252ca65a2559
+SHA1: 5b7c6e585eefcd9c00e72fb667948f398bdbd685
+SHA256: 97ea2e15a835523bf2a8ddfc2280049ef5ff3198fb50614bfb5119af53e17e00
+SHA512: 2c22f15cd7e1915bf5f69fe1aed7a60a9e32ffbcb4703711b17c42c085846a8695c7a4cebdc09308395814df83e62a436a72113d66b1b7204a98b4ddb672eee8
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-ndk-ha
@@ -468,6 +546,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-stream-geoip2-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Filename: pool/nginx-module-stream-geoip2-ha/jammy/nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 108980
+MD5sum: 3abb3ac018fadfac05b252f1613d0ef8
+SHA1: 27edfcf9ef64ce509ffd7eff9812828315fdd04b
+SHA256: 776c487f5534576a92350e56ce66118f05ec17ac0212cd616f1680fc8a19b373
+SHA512: 82a6f7e32e5059d60eb8bf6523e82b9b6a3d1b76d9ac68c54333d1703dbb490caf021b12257b693b4accc2151a97ce112914c8cab25a981b79114a58b0db5337
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-stream-geoip2-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~jammy), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
@@ -598,6 +689,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-stream-njs-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.35), libxml2 (>= 2.7.4)
+Filename: pool/nginx-module-stream-njs-ha/jammy/nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 1714858
+MD5sum: ccd2285d09098f611f91a5f1270fa232
+SHA1: b12703eddfb997ebb3ff177bbc003037a7c32df4
+SHA256: 2611dccdec2ad7be26c1ce82a5018a92304a4a196ca37f2e86a4e2f18e687dd3
+SHA512: ac6c2a0e5d93bf2e6edbbd746dd7dd94d35093ae1dab09f77bdd4d5879408bbae88e331da327e8ced32cd1daf42d1e3eb24d95a56e66c6d3df599f04ff1eb935
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-stream-njs-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~jammy), libc6 (>= 2.35), libxml2 (>= 2.7.4)
@@ -663,6 +767,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-vts-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.10-1~jammy), libc6 (>= 2.14)
+Filename: pool/nginx-module-vts-ha/jammy/nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 291040
+MD5sum: c3396f509b4faa05bc67cf0585ecaa66
+SHA1: e4931ef0eb1f04ae5eb281749b1b93c7877bbe3d
+SHA256: d77f8884b228a2710d49b688f904a2a95131b729417db9b910d428816aca4f07
+SHA512: 85523cc18a96f659a3878cc3c3ceeb307149dcd4fc35de7cda858f2734441762019a7bdbc617c51df6f8971c7e5b39941c9f02757bb7025a195bfed0a8086e1b
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-vts-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~jammy), libc6 (>= 2.14)
@@ -724,6 +841,19 @@ MD5sum: 9b45e6457ebafdc413639e6b8eca99f7
 SHA1: b3292a3317f7b65192e940ee59ac28377bd9c34e
 SHA256: c1547fa9e7ea5a9049988d6951f5733e422fcb02c7284cecfd6057281138724c
 SHA512: f0389db8f0fea2709ebdf2d28d62d63bb16d51419898f5abeb8deb23cad4bf52c8696f7bf3061199ff0ae9bc09c8aa711a8b857a9847077a20d1fd349838d073
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: njs-cli-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3
+Maintainer: Palvef <packages@palve.moe>
+Depends: libc6 (>= 2.35), libpcre2-8-0 (>= 10.32), libssl3 (>= 3.0.0~~alpha1), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Filename: pool/njs-cli-ha/jammy/njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
+Size: 1397234
+MD5sum: 88f2036e171e209fbe83dc0b00c17f78
+SHA1: e08f55a32cedf3f040c28dec3a6874021bb85637
+SHA256: d7adf9f494b92b05a349b3667a140b61274a71706de840764021be1a794e0be8
+SHA512: 89c639c0e5130a7a27b2e05508899d99f3378e02d5a7fd0c61ed4d8fb2dba3e8407e220f51cecdef74cc008ada473280d3ad5859920ae3d94d79da3572e35652
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: njs-cli-ha

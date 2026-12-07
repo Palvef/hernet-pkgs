@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Mon, 07 Dec 2026 15:54:18 +0000
+Date: Mon, 07 Dec 2026 16:02:13 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: trixie
 MD5Sum:
- 247876798b2abf805633882c18f88fa2            43588 main/binary-amd64/Packages
- cfe0250836a21dfeef7749348ffbd548            11768 main/binary-amd64/Packages.gz
+ be25828eeb12e43ba8d0b1fb00403684            50954 main/binary-amd64/Packages
+ 645d093023e491e5ccd4f8b7f86060b9            13594 main/binary-amd64/Packages.gz
 SHA1:
- 9dde5f4e61790c1a7c98d2b44d5b7badc76be9bd            43588 main/binary-amd64/Packages
- fd300ae2f9c765f6c46c594e3570555b7f33096d            11768 main/binary-amd64/Packages.gz
+ 9aaaff3a4c0e303580be4ab9b916fbfba242e697            50954 main/binary-amd64/Packages
+ 982c5ebce36719c242f4005141c146712790b078            13594 main/binary-amd64/Packages.gz
 SHA256:
- 56ea8273cb4d1a86a41e492e57839f8b6800e75de6ca799754a3c0911015e5a7            43588 main/binary-amd64/Packages
- dba41f56b6590f7de3d529bde3f6ee81a70113fefde55a8aa656956b388e0686            11768 main/binary-amd64/Packages.gz
+ 1830f1c99fd67bd4f059a619e8b9b0c3ae0450bde66dd538df4fd81eb1c35547            50954 main/binary-amd64/Packages
+ e69cff9d9f6340935bd8034a3cb29d238789aa51a1edc15521bd566686796714            13594 main/binary-amd64/Packages.gz
 SHA512:
- 83758947862de0ada8d3ceba279c812af2a927eb20187bec70840148daed738f279e62526bc29f7f88b605ec08fcfb2db87459784485c8869818eda9215654a8            43588 main/binary-amd64/Packages
- aa99bc3f143f039f5b0a952140f01745547cae1345bd8369e572a88ae1ca7f05d7712717b9fb6ab418c73d0699f10c7f7000ff2df0dfddc62165386fae25546c            11768 main/binary-amd64/Packages.gz
+ 95ce5d4a1f784d6b3769443f8d58ef198cb457347f30d45962a15cb205dd00ea9e2f1267e225647fb0a3610fba49438c6ee9a84edbdc6263eed39d67862f1af7            50954 main/binary-amd64/Packages
+ 890faede6a18c969e156a2a1bc436fde8f3d7cf3226097dc068bce6e6308e9b628caeb3902b31eeb1bcd38dbe0aa98921449461f08e2262860a5323be005d81d            13594 main/binary-amd64/Packages.gz
