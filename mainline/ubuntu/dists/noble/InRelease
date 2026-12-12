@@ -4,33 +4,33 @@ Hash: SHA512
 Architectures: amd64
 Codename: noble
 Components: main
-Date: Tue, 08 Dec 2026 14:17:39 +0000
+Date: Sat, 12 Dec 2026 07:42:49 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: noble
 MD5Sum:
- c97211b6a64860db05dd8b32f02a9028            50644 main/binary-amd64/Packages
- 492fbb9acef6782cd2d023f7b46136d3            13595 main/binary-amd64/Packages.gz
+ 7fb245883edbcfb68e95d11065dd49bc            59357 main/binary-amd64/Packages
+ cd7243710884100bd283b2f93fabca25            15809 main/binary-amd64/Packages.gz
 SHA1:
- 220326cc94bdd20ffb154f303ed4b17a64dcaf2e            50644 main/binary-amd64/Packages
- bbd8e42b62da9d9abf4b252ec0274b9ab373aeae            13595 main/binary-amd64/Packages.gz
+ 3450bcad83164e9913f6636deafdf42f1586da00            59357 main/binary-amd64/Packages
+ 4b37cc5982ba09022d334c85bb5ea21b4ed81fe4            15809 main/binary-amd64/Packages.gz
 SHA256:
- 25627e17c015fa0cbc5f3784bca1016392306e463635bb984b130a6f67560f6b            50644 main/binary-amd64/Packages
- aa457c79e56449844188e98dc377cc96320051e9480ba616d115238041952ebc            13595 main/binary-amd64/Packages.gz
+ 7d31a16f56136aa665d85274ee03b257049f84597e803510837f8968a66321cc            59357 main/binary-amd64/Packages
+ 80e953cbab39afc6983d622b842a96ed75bc43f3201233cd1117e251df3f3c64            15809 main/binary-amd64/Packages.gz
 SHA512:
- bd5d64bd028c8931f2f6eeb4013a4c02f786a7d3e8417152a31483ee0ceacd6c253fde2fc789d4571e3c4b5ac8ca0049f7545f48d659a5a3d1d196154799f793            50644 main/binary-amd64/Packages
- f59e1fe06a79d88fe4f24c53a41a9daf7e485e535bc35d0126e589e1e8eb10ff1348475da3ff2410286e4078820764094e495851d4528d580c4e8507e83a1642            13595 main/binary-amd64/Packages.gz
+ 2104108f4ced14639ed7f243582f81e97a8bd88a911205eae7c862f72b3cbd0ab5e73ea7218b2bff10d299cdbb1996997960b0c689b71e33b926f7b99ad75017            59357 main/binary-amd64/Packages
+ 374cf1550148ae95a43df42696a7a34fa798c7b25ce0d90167f6f3c87216e5e40c52005304e0cdbb97b48c1e4499292cc3f2cc7778a98fdbdaa7baa03318132f            15809 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsYEYMACgkQtWh7jQGC
-sxIgZAv/RVO4K7I7jGirCC98JEPz14IEdA8J+OffT37hji1yFf/PSOC+O1XxgdJ/
-880w4LsD69s2Jbq+sMjKuCfoy8JBKls4u3+FjONnTgZiwxP7lRdnLoILRsQrKf9B
-aPcbNWLFDID59jtFoMm/t/0AT9UStJ3kJroEvsoNJmequY9SBHxeHjoqyLKwzEA6
-4DOI2n0YBmbjURffH8KY11e8pk5ADhwvQO8uL01J/B9UqgaMp6aNyHjEVEr8CW6o
-Ek0D2QSmphjWOTKNa0DumfJ1PXJVlX5aRn2owdtVdSPVz496AthRLdGuhNUltQDV
-H3xp0P3Rc6aIwH9cDFwetIaYUdrysiLuA0tK9hhZ1nCHd6Zd6PPcBym4iIxia5zv
-GLvkpQF4OmY24cBVd2Q4fpusuGQGM70TyoXv/TYqYeOIHVSvkgBheqPiWRoxfaEa
-hC8Q0eo0wBAz4mTjA6FQsbV4OfVC4x+E1r/20eRAdePK0dATqT4YpgBlf7LVbhHF
-GHCNQHiI
-=LqEY
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsc+vkACgkQtWh7jQGC
+sxJTSAwAoitwQaOY7DoeZYucigJ4Fc5cwKpTY7JC+9sa2trOGjCs6doQ3Ne6utAK
+ZaaENWTQlTGNDgJxgCqosVkb9I0jDAs35LxVswdml+R38ZCCWN3nsWAl973ROQMG
+KWwLcF68MdIYLj7JoMnnZBFiUa6BM8myMydoweOdKnmwVW6dqRO/FsOJg2OmsNbj
+DfYxPFkBWKq0r+bbNK31G7qBOGYTbY566ct82Okk71OVfklzHdIj4xqEuUSdDouN
+Ug3P3VmbwoS7Zw/4wxBUSjNS6S4mxDfv7woj+5hOlQc0aqR2nvDjPZ1Pj+h27lJL
+pi5FD5vyBN3f1pNO8Lhn30BlAt2pIHtUba/rgWGr9zoNwUentB9RXvThu+bh7XWI
+ogGTmN2XzrV/Pk3yMB1p2tEI0GAz83y2yZCrrZlKbtoKT16CgJFiC680q8NfNvCz
+0PVeEkEa/lcxmDx0Ee0ZMMIq3R1JD+tRKxCfvBatwRZ5973PWBLyGtODhixM9te3
+ZGqmq+dZ
+=1FEu
 -----END PGP SIGNATURE-----

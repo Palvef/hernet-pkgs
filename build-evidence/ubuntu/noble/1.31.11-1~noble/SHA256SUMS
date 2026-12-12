@@ -1,0 +1,12 @@
+4c3c5eb4e29e4f4673fe4ad2d57d10ea3bd833ec490f4613b4c19cbb1319d2bc  nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+6f05c2ce74097c2eb72de88e0eb0f46080f719ca537715727523d6decee8ed5f  nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+c77010476209137dc6ca1b129bad6bb8859c9c75a4b9e6bd3c246d26de8d9162  nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+585e5dcda1de506b35c4cbe6aba11d9e525611d1ec3078688bc42823360b7d52  nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+27213925f70497d19d3177a0370e9e23a35f4038b1f680085075bed71778514f  nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+ecd0a68da2625d2890e284797309a988f855b8d28638a19c2ba60fbb1bb0c465  nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+2e718e67ae10c6b22edd743452ed174a6962a0d9cc3568ae4c8867c13fdf09e1  nginx-module-rtmp-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~noble-r2_amd64.deb
+0946172662fbf0bf9ddc2542f9a0adb7ad04f5f7eb7fbf65ad90bad8dd0047f6  nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+6904adf72ddc72ffa5551b0032ce158d2286c87fc2c65d8ac5917828620b5c4f  nginx-module-stream-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~noble-r2_amd64.deb
+3e64288aadc4b07f9d060ce3324ee53997bd70cafa08d871e33caee3c108b3c0  nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+fbd97aa1e5c1547ddbcdef553a7949eb1276807c17bf15e8bd5766404c9e5e3a  nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+740a3ece390e2c6bc777ccb3989aad40910e0e34ee790fc1d9f67507d51e0619  njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb

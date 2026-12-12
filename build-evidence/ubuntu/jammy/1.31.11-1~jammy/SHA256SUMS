@@ -1,0 +1,12 @@
+b9dd6e9b8a9681d7a40953569fec9e9b10bb11144521d97daf21d84e6e3360d6  nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+d6897a713e80b82f1bd9a41828942f2bd5873a7a80fe1b9848a897c5b6095099  nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+3f326609c276a8f785f1d022e69e09e4b62c69b47be965e28eb10e2f52f26073  nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+028492a2c97630008d92651db8e3c40cfc0f3ebb2f24241d1bda7acbd6969fe5  nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+b8a675f5886683c917ad915e5917a7d5977821dba73219ab183b9047d6e8ee9f  nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+65ae82fc2f91665b082a0adcd456aabb6c5c5d886612587bf27b49b4b3ddd4d5  nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+420c1a68c705c7b3361f2c4bcfbbe94edd9e7ba594dc454eaebee30fe2f4bfa4  nginx-module-rtmp-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~jammy-r2_amd64.deb
+0d04f8b96d546373259c4e4c74dc67c07165c2a27f49add4d34bd486c07e3d5c  nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+4758f9ccabaf854ccfdebe2434eb07305ca9a6140bd8f412a93e545cc7a3e9f6  nginx-module-stream-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~jammy-r2_amd64.deb
+829fa3588b8bdc3257ca27b13085399fc6042ae6b26ee302b5bd99a3309a22e9  nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+60c4f4fec1ce0723fef2a04bf9c13f58ee15f83f5e2d397fb8f63dc8a7fd0a15  nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+4ba7cd1fec1ef216d3fa7825c08720e3d5882ff2d9ec4640502dee08a9cb3b66  njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb

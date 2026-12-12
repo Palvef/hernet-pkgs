@@ -1,0 +1,139 @@
+diff --git a/nginx/ngx_stream_js_module.c b/nginx/ngx_stream_js_module.c
+index d32b8f1..3b798e4 100644
+--- a/nginx/ngx_stream_js_module.c
++++ b/nginx/ngx_stream_js_module.c
+@@ -13,6 +13,8 @@
+ #include "ngx_js_modules.h"
+ 
+ 
++#define NGX_JS_STREAM_GUARD  8
++
+ typedef struct ngx_stream_js_ctx_s  ngx_stream_js_ctx_t;
+ 
+ typedef struct {
+@@ -60,6 +62,7 @@ struct ngx_stream_js_ctx_s {
+     ngx_chain_t            *upstream_busy;
+     ngx_chain_t            *downstream_busy;
+     ngx_int_t               status;
++    size_t                  guard_bytes;
+     ngx_int_t             (*run_event)(ngx_stream_session_t *s,
+                                        ngx_stream_js_ctx_t *ctx,
+                                        ngx_stream_js_ev_t *event,
+@@ -76,6 +79,7 @@ struct ngx_stream_js_ctx_s {
+     unsigned                in_progress:1;
+     unsigned                preread:1;
+     unsigned                preread_send:1;
++    unsigned                byte_guard:1;
+     ngx_js_periodic_t      *periodic;
+ };
+ 
+@@ -1327,6 +1331,8 @@ ngx_stream_js_run_event(ngx_stream_session_t *s, ngx_stream_js_ctx_t *ctx,
+     njs_int_t          ret;
+     ngx_buf_t         *b;
+     uintptr_t          flags;
++    double             allowed;
++    njs_opaque_value_t result;
+     ngx_connection_t  *c;
+ 
+     if (!njs_value_is_function(njs_value_arg(&event->function))) {
+@@ -1340,6 +1346,32 @@ ngx_stream_js_run_event(ngx_stream_session_t *s, ngx_stream_js_ctx_t *ctx,
+ 
+     vm = ctx->engine->u.njs.vm;
+ 
++    if (event->data_type == NGX_JS_STREAM_GUARD) {
++        njs_value_number_set(njs_value_arg(&ctx->args[1]), len);
++        njs_value_boolean_set(njs_value_arg(&ctx->args[2]), b && b->last_buf);
++        ctx->byte_guard = 1;
++        ret = njs_vm_invoke(vm, njs_value_function(njs_value_arg(&event->function)),
++                            njs_value_arg(&ctx->args[1]), 2, njs_value_arg(&result));
++        ctx->byte_guard = 0;
++        if (ret != NJS_OK) {
++            goto error;
++        }
++        ctx->guard_bytes = len;
++        if (!njs_value_is_undefined(njs_value_arg(&result))) {
++            if (!njs_value_is_number(njs_value_arg(&result))) {
++                njs_vm_type_error(vm, "byte guard must return a synchronous byte count");
++                goto error;
++            }
++            allowed = njs_value_number(njs_value_arg(&result));
++            if (!(allowed >= 0 && allowed <= len) || allowed != (size_t) allowed) {
++                njs_vm_range_error(vm, "invalid byte guard allowance");
++                goto error;
++            }
++            ctx->guard_bytes = (size_t) allowed;
++        }
++        return NGX_OK;
++    }
++
+     p = ngx_pnalloc(c->pool, len);
+     if (p == NULL) {
+         njs_vm_memory_error(vm);
+@@ -1391,7 +1423,29 @@ ngx_stream_njs_body_filter(ngx_stream_session_t *s, ngx_stream_js_ctx_t *ctx,
+ 
+         event = ngx_stream_event(from_upstream);
+ 
+-        if (njs_value_is_function(njs_value_arg(&event->function))) {
++        if (event->data_type == NGX_JS_STREAM_GUARD) {
++            rc = ngx_stream_js_run_event(s, ctx, event, from_upstream);
++            if (rc != NGX_OK) { return NGX_ERROR; }
++            if (ctx->guard_bytes < (size_t) (ctx->buf->last - ctx->buf->pos)) {
++                ctx->buf->last = ctx->buf->pos + ctx->guard_bytes;
++                ctx->buf->last_buf = 1;
++                ctx->buf->flush = 1;
++                s->upstream->peer.connection->read->eof = 1;
++                s->upstream->peer.connection->read->ready = 0;
++                if (s->upstream->peer.connection->read->active
++                    && ngx_del_event(s->upstream->peer.connection->read,
++                                     NGX_READ_EVENT, 0) != NGX_OK)
++                {
++                    return NGX_ERROR;
++                }
++            }
++            cl = ngx_alloc_chain_link(s->connection->pool);
++            if (cl == NULL) { return NGX_ERROR; }
++            cl->buf = ctx->buf;
++            *ctx->last_out = cl;
++            ctx->last_out = &cl->next;
++
++        } else if (njs_value_is_function(njs_value_arg(&event->function))) {
+             rc = ngx_stream_js_run_event(s, ctx, event, from_upstream);
+             if (rc != NGX_OK) {
+                 return NGX_ERROR;
+@@ -1452,6 +1506,12 @@ ngx_stream_js_event(ngx_stream_session_t *s, njs_str_t *event)
+             NGX_JS_BUFFER,
+             NGX_JS_EVENT_DOWNLOAD,
+         },
++
++        {
++            ngx_string("downstreamGuard"),
++            NGX_JS_STREAM_GUARD,
++            NGX_JS_EVENT_DOWNLOAD,
++        },
+     };
+ 
+     ctx = ngx_stream_get_module_ctx(s, ngx_stream_js_module);
+@@ -1480,7 +1540,10 @@ ngx_stream_js_event(ngx_stream_session_t *s, njs_str_t *event)
+ 
+     for (n = 0; n < NGX_JS_EVENT_MAX; n++) {
+         type = ctx->events[n].data_type;
+-        if (type != NGX_JS_UNSET && type != events[i].data_type) {
++        if (type != NGX_JS_UNSET && type != NGX_JS_STREAM_GUARD
++            && events[i].data_type != NGX_JS_STREAM_GUARD
++            && type != events[i].data_type)
++        {
+             njs_vm_type_error(ctx->engine->u.njs.vm, "mixing string and buffer"
+                               " events is not allowed");
+             return NULL;
+@@ -1677,6 +1740,11 @@ ngx_stream_js_ext_send(njs_vm_t *vm, njs_value_t *args, njs_uint_t nargs,
+ 
+     ctx = ngx_stream_get_module_ctx(s, ngx_stream_js_module);
+ 
++    if (ctx->byte_guard) {
++        njs_vm_type_error(vm, "cannot send inside a byte guard");
++        return NJS_ERROR;
++    }
++
+     if (!ctx->filter && !ctx->preread) {
+         njs_vm_type_error(vm, "cannot send buffer in this handler");
+         return NJS_ERROR;

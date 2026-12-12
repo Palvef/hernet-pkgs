@@ -1,0 +1,12 @@
+e691f7ed7de9115512186578254631ae4ff8672a601197e294c5066e63d5624e  nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+99bf80df68b678248e8ecfa9b4f3ee24d1cb7fa093d08d0cc5ff21a1258d0b26  nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+1b853ed272bc21b628007c1ec963ba4dc978cf1dce6a6465c190eb8bbf91c086  nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+8ec737d130a996518330abcba3303cacc8b178c2d6d87e120ba7d446d3c69c6a  nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+c1ccbad8493cd1df588f5fdab0f4396657edd430c545acee1e5a327f664ec733  nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+8b25b6d367ce312f7dce8ef365ae677726d882c84ad3af56d9b50317e90e7c00  nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+0b9373e7f46ef9191b97b4944e5762ac47967d638e26511a85401d82ffc93f6c  nginx-module-rtmp-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~bookworm-r2_amd64.deb
+25b2b44dd1849a0581c24d3def784df8b31285eeb72215a3ed9ee652c306dfcb  nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+4bef90a5b7be962bf9ab4716f17a1b02781779951d83c14f71224400d125dd03  nginx-module-stream-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~bookworm-r2_amd64.deb
+dcf6f0906ddf7dc73211c00c9ff706e7edf88c1286ca919cc61ceaa563f57c45  nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+ebfa6e954d165a6f020d7221c2d2c87f230b8a12254a517da8a739080ca4f5b4  nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+1b24a883ce44a6dd3b67ff5eac9422cc6874a392c551391a5d84db366f4a6951  njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb

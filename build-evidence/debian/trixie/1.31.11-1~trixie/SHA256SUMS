@@ -1,0 +1,12 @@
+e8ea6067e5b3fd973c7c127773a802e3cb78e25f3cd959c40a4be89de7c8c395  nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+b88200f98efd2861994d3cbe45cee50d7b2647a7752d450dae16b18e7157cbbd  nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+c72d4ea1624c4095d5470231c5cc012f995e97a24a31c97998eaff8d37f76826  nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+64ac3559fda644990b7da65ea43eeb5fa04125ab72f6ac468a2aa7bc9bec16be  nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+370c03418e649323db446b56199484b02531322e2bff0409830077a33507b4e3  nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+17894f51dc1d3db2986cbbdb0afe47b2936a1510d0eab8ffc3a9364b574bb410  nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+3588474f0d8e8b898482811d9fae76baa6b58014e4327bf9fcc4f4866027cadf  nginx-module-rtmp-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~trixie-r2_amd64.deb
+a44d97086ce34cabae650ba1a58aca32f2adebfcd3a6fba06d21285b2fa541fa  nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+dac061ca041bdd0452eef268acad125e227d32ea583e59732799f03639e4680a  nginx-module-stream-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~trixie-r2_amd64.deb
+36f037c270c37074c553fc97e44ade46cb46435b57be9af7d3e0e8dd21164caf  nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+bd82ee4fbd495b3c56530d672cc9f1bf1870c097d0cc3ef69ef27da63dcc2a47  nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+1d629912f9a411a81e73d53774ce5e08c175da1a626807942602dc589b672f3c  njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
