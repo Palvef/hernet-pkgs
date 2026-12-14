@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: resolute
 Components: main
-Date: Sun, 13 Dec 2026 17:30:54 +0000
+Date: Mon, 14 Dec 2026 19:03:15 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: resolute
@@ -22,15 +22,15 @@ SHA512:
  92e293346192bef4e191b6f2e2c3403427aa4ed3172b14d938111cdea5a0c61fe92dacaa98793a3e5b0ae8f6513804089a3f5f2d365ce5e6cea412c99d50840d            15838 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmse1k4ACgkQtWh7jQGC
-sxJfbAv/SisoeNny1H6IMlkqPfnXUy7dn4WCgDHAPOpY3LRUn17YHz7VzvUHzR3Q
-IW6i/zOqIR+BlBp8Az17A+yxGeUmnuKHuk+9JUCDJaxjvAFJe82+HvLMgWTbftqU
-NCmER0P9gN8Q1+cKgcqdzQR2EJjSo5aedTcOmOOn69pUYWpQgA3TD+8UrrrRexiT
-gIlnWBlMYxJBpGcA+UfawY3v+bKLjvEvFk8YM5LKbNygVd+bXcxpJ4t6QfTLAylp
-ZoUste7gfi7bupUjw7YboNGupXBETF6u8TSvZz8rh0clNDctMuHTCBS5JDT+EhYv
-dwOCdHXZcNNg7Lp1Hn1GXXnTuSEW6coI8gAf1Bk/6C51fuhSmN9DPVws8m0PJCCt
-GmXjLaffwOqkXFgBSMAVPxSd//TOHXaFYlQ6FDJQ7XUSMsCQiF+Jb1LDJAb9duns
-fgdCdb8s9gCWPKM76x9cJ3yDK+bQlDYGHsuAnPw73baDgzyLcMCj2sXaluYg2+7b
-pUtFOj9G
-=jkU0
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsgPXMACgkQtWh7jQGC
+sxJ00wv/VfNK3o3eGqxEPVSNS1CSyiycvGNdMQmfry2eukpXj6aToYbFmWyKq6qu
+5b6HuM1WSmuIYCv40pqxBXU36A1vGHQrnNFpb1gyn2Llr9prrdqXIk3nb+WpaS4a
+a2HU7zOuCmzLsobXVE8frfhPupcwifGJmQO5mP5J6ZnHoWNv9unsGH/x0wMErnQM
+PXjNCk/2P22Ds5k4WjBer54PLhydePxiB2vgYpsgyMaTI8OuBkM2ELerWXL7/wfC
+pQr0NLdwBRCjt5EPHYNQ9s9ErOsW+stJ+VTfMDzxGDHfXQ24GL6DIaNi/pX2LC+j
+vTlQkxkbKBNFbCduc+TiPY193t2iRJTblrL4baBUcJpTUBMo2pGeQRz7/0eLa6BT
+eReqm8+oBd/a60yLDP118Bbn2bN6kVn6oxvO7ouz8S7SV5jjCCKcy/yJMvf4tH+9
+UNr3dYuhfgSk5YhPelyJBKxW9jGpgoMX8hUYgAmH46v5KmdQrhR7YL6B+A6CmiNa
+d25xS7Gz
+=nA/g
 -----END PGP SIGNATURE-----
