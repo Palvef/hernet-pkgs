@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: noble
 Components: main
-Date: Wed, 16 Dec 2026 14:16:41 +0000
+Date: Thu, 17 Dec 2026 09:42:56 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: noble
@@ -22,15 +22,15 @@ SHA512:
  374cf1550148ae95a43df42696a7a34fa798c7b25ce0d90167f6f3c87216e5e40c52005304e0cdbb97b48c1e4499292cc3f2cc7778a98fdbdaa7baa03318132f            15809 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsinUkACgkQtWh7jQGC
-sxLLlwv/UfsK1nR7PamwhlUjB9Sr/Gm/IAYCBlXiElJ/nuI8RCL1m5/+dnQnV6tj
-JNMj6FYdWrODcMLMIcHGmA+d9+HfdggXDT4CsyHCm0zBpe3rArN+FjR+OOrSff1m
-t5wHxaj3aBxo9KXNA7t1jUKF8ZgRyw57ulRPQBAErVK87uUaeapDsVhwnwsWH7Aq
-dhL6LiF/u9RjhrkELAsbc5YrLIfZHQC0CaAMFZBNW8GWxAmmQixgeCGwpcS+UXGE
-9vMn1mKB76Y+DRyWpeqS9HfTd5iPd2ggIbAqNFeo/Vhe1YGBnCfnJmAteGdRTTYg
-Z5Hoou321mKCCQKpM1LIn0SsM4twbvFahQ/9+BXdT2KRf6AR445ekOHb6miLIViO
-Q2bNVnmLxIV+q/aBme0DnsxbciB8jjBeGKn5z6ByQe98rT9ne9tyP18oxS3zcGup
-+Tiocp39WhFRtzCpvHwjI7KjLADJ9nJZViI24C9DDfFpyuYVJbQ/2YKeYKdr5vl/
-fO7/Ytf4
-=TRRq
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsjrqAACgkQtWh7jQGC
+sxJynAwAoCXdUvnGXzgFCGNEbMTS+6jDshJ5jmjQz6jv+WmFmp970Rr6Zg6pSGFM
+G47gOe+AyvJRWE9Ql3qRJaJxY5iw7FI3e0YY9gVyqWbh5BOPIX5nDTdmhlHrAkah
+FpVawqhZB8N/UjKHUcR/Q4PK4ZekYdenFYkJJwHLfNDOt1M0eJV4W9zpC/ca/r8F
+kTxzYmib59HQ1mxk46HzU4be4yO/iMQBsyqzXVkOmKWuHqeh1ukR7mJeK1am/uDf
+XE4iqbU4gmy0ee+yUYB2/9/2SSba7jWKgGmqsqvyCPLSwrSWstsFALY3/z9BNll0
+2IwFpYUhBPQr1lDIQTDm6z3N6bJuwmgqp6wDreo44hsyWlzvQqrzJfep7jRLT06Q
+/GwEfXfDiyNYgHjOJvQCjClusqxF7TpPIuG8e3vy30/b34HlirjbKG96NScbxGEj
+REr5rtBBtVqHgilzgjndaMsqkdRTB1VIF9GkqZvxHkU9COW8znCP/XZNYrg0ShPG
+YhKNyJeL
+=y4Qp
 -----END PGP SIGNATURE-----
