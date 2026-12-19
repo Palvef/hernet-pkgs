@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: jammy
 Components: main
-Date: Fri, 18 Dec 2026 09:29:48 +0000
+Date: Sat, 19 Dec 2026 09:06:20 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: jammy
@@ -22,15 +22,15 @@ SHA512:
  27c2aeaeea8c149d6a9e0ce31aa744f031ca73ae4db61a0541709d1fbb634e1339100856faab8d8ace90ab5ceaf1de33ae460c79f03b06806e8a6b476d6b8744            15811 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsk/QwACgkQtWh7jQGC
-sxLCtAv9FKSgTzDl66C1+GBrQqwTRk8eRIvcD7vRLWPMNkELAgfJSdEi1MlQhhxR
-BrOaD1HbvzwRMHV0V7zp3LC+cxW9bdiMMvzHPGv+5ZM4kMVuDaMVXqs1JxjiNbX9
-tLCnhpNhNSB1+Tvx+4m4vAkYDruz+pywCAuF4K7KMQRcWsIYjXJi5GkvZ40zvA/e
-igtF5yBaFiF3J9A5HEjBpw3rKmr++netupW/wM0MRINXkbEV+hsQ+5FZnjzjRp1Z
-fmncDp9F9Y2rG8e2pFmn9djMIAWoI+ChWT9pMGy/f7zJtFJAiNNM1Yh1hTIChwbR
-AjTZRigcolAC/tjNG9l1ueLNvUe6A9yUW1jcDrUh/6Co9KSprosA7txftdWy7+iz
-kWuB0+KW3KdOZCiBYYK5pAymE/dgVLhFdcX9m3jt/X/7LJwA3ZVedNV7pjIvJFxE
-PwtFNY+H3MmIpQb1wh7bq8+KKtpp7Ypw19RY5zLRW+CaM0mZy4aoxfv0utvQXCZg
-+x1w8fBK
-=eFuH
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsmSQwACgkQtWh7jQGC
+sxJWSAwAgJrJQE7+6F9mgCKzp5OgRnzjt/B6//g5Cor1n9KHXrc+vtPDAI3dAOJ3
+HJppbPk9QBVKffe/FTO0jXWfb24l5rpj11GvFmE63R3NbTBIIuvxai5tIAwnmUu0
+sFjx5YzpNLv2RUGmyP0PrFrW+k/rAsHd7BpMgNixSS52Q1StZkJrZVk7m64Lp4JN
++D0WtkrZd1yDAwLqc0HszssgRvp7G8rrdKMcibAVzp7yXq7qGw80f+rUWhcwljlQ
+oYc+XBOn7Y5SUinM4QqDFReClXa0lKAs3ZhyKHRz0ixOEc4REF0vjl3KsvxznTtI
+8AEKLGqHVAm3RI0os5Yc3e8xAj8xdQPU0W8256kmUCRNvvRNs9R0TbzygWHIeUJ/
+IXLFy02bIojxm0NXnsamMngSzwFj8GtoTmnA/fqV6U2nswUI/n/yuiwxY2FmjhY1
+BKcsbg0Zy9/bgwANYA9G+YNKGGgrDzAYokw1vOQul8xeKpEfMkWg2zwj4ksacKcA
+rL6HiGCz
+=NB9+
 -----END PGP SIGNATURE-----
