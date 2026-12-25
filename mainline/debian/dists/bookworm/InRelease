@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: amd64
 Codename: bookworm
 Components: main
-Date: Thu, 24 Dec 2026 10:13:56 +0000
+Date: Fri, 25 Dec 2026 10:23:53 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: bookworm
@@ -22,15 +22,15 @@ SHA512:
  39da983c5e17a971fa270ed59e8bfdfe416d164b669877edbf55602764a848ec92efd221d028acdc2be5bba1f4f789a4d9321b43420e95ce01eb793f332a7646            15830 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmss8GQACgkQtWh7jQGC
-sxLvfQv/ZcpSnr8C/hGGvZxvYNsUtkw6bi3mz6GGxhzxZI4AB+tKXCYjGcGi2TXP
-lDFSNJVd8MO1NivRNf74ECyce7Dnenu9mt1qsPfUUXP0CBk/Bst6aZ3oICHoFSIu
-7Kr7I0Q3BoShQP73vM10jOb5/7Azeiu7XUP+bMF6pTAU4csqz2J1ekdYFWIIMy3g
-GHsU4zk+AFlNcdHwE2OXyGNplS8ZkjhkleR4AERnfRMIxofNqnieEdP4aWJuIRFF
-gPRg8qimHF8hBZ6yq19SVYhFbh1Ebn5AOBE2xdsmAHhHqJ7aerCoR3r1quKMqsoy
-qV0h9WBg9XdzVVvcxM3ytZBz7XrZqNmbOZNz+VuI8r+Lqy80oZRakVG0MK4NdxQw
-LCk1UtSNz/1zTqRcLqIjtNttZODaDlq0gXwuGBGFlfEg0bMbVVo4QMTImPFrD8sw
-Y42+Ymxn58AzsK0uxhl8kdphkDxTIA0xYVUIUgZ9yp6YEoCjDNBCw9ek8dl4W2jD
-9dHjOyrF
-=vIvG
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsuRDkACgkQtWh7jQGC
+sxL3Kgv7B3hN8/Xti4gU/RJJJihaw77iKwS8WRCfHwivv+NyBXXDbUsYBbLxehTx
+GABbHmuR+HAm2WTu7JbUQ0KTeg6l2lHzc77qQuddkRxW+fyMiu4U7dUEVj5TdJ6I
+34oRGMPUReyNws1fIt51jY+TjdJu0eEzMNxTFZniyE/8k1rKaN5o5NAZhyFuPnyi
+m8YKOxaQQJ+xuwESXtvzXKg/Nv2Dr7qEZWwQvdx/lQ3lmXutp220LauahlpVrVPo
+wJgIbvZdpfAmXpw5sg4pUsIqF+w5DAbgBu7JqDtH6FjJdFxfo5L5VL3tJmMPTRWu
+mHOLwWkJTqqAlOVDQdjioEjLQ2Y/9taG6C4xYYJMaHMYvKhLwPqQ7Tv/HLmpXiUX
+jLGaQgzgrE1AmbL7AQnomshtOelvaQayFhBfJ3DcbyP82RTVUqL2yHub4xfodDfc
+Qf2uVUrwj+4jfSkHm73crg/HZ8ogTwp7FeTCdXymYMpPiWntbC3sQiCB6z44zArb
+iIczJXN+
+=B9sR
 -----END PGP SIGNATURE-----
