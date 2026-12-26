@@ -1,2 +1,3 @@
 PASS: intact response, client reset and broken output filter stay distinct
+PASS: async preread completes without another packet, data still proceeds normally
 PASS: snapshot recovered after an interrupted write and saved the next update

@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: jammy
 Components: main
-Date: Sat, 26 Dec 2026 02:19:35 +0000
+Date: Sat, 26 Dec 2026 02:25:28 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: jammy
 MD5Sum:
- 53aa606fb7cbdae715b22e6af2a7387a            67866 main/binary-amd64/Packages
- 68e6aac856cb19a41d9944753a3c59e2            18009 main/binary-amd64/Packages.gz
+ 91b0ad4a9b5275c11448e5d3d06aac26            75151 main/binary-amd64/Packages
+ 84628f56d86f76535e6b97018b0229d7            19829 main/binary-amd64/Packages.gz
 SHA1:
- b12b60964f91f925993bfbf0630420b7d90a2012            67866 main/binary-amd64/Packages
- 8c14f7e04860249baf28cd566f3eb4a5fd793508            18009 main/binary-amd64/Packages.gz
+ 8f83cfcdf46614503f3a3b63570d1c90c06cec29            75151 main/binary-amd64/Packages
+ d70f39c8c6c97daeed5587a5a4bafe4f114e71e9            19829 main/binary-amd64/Packages.gz
 SHA256:
- 16aa29dac5613ac10c0544f72f7e724f43d033c962e3911fa326c425a94b350a            67866 main/binary-amd64/Packages
- f7ecaffc7ddf0a565262094e0a02c54644e56a31c9156d53eb637a43f2b7755a            18009 main/binary-amd64/Packages.gz
+ f479e1721b592be97492090586dcc704859e0ab23d25eb77b476a45d51008eb2            75151 main/binary-amd64/Packages
+ d966a13c1ec26c4262920b26d08b7109b7f3504f7f2f1967b6875778d18f7c3f            19829 main/binary-amd64/Packages.gz
 SHA512:
- 83f9a37b7ee981a87a9878b9e4d88602c6410065543a0e941a8a9f92fd9431ea32f84c4b1dea52e60ca18a145889e30cd1a8706f1a9e5e957b2698a49e7187f3            67866 main/binary-amd64/Packages
- ddb7d70c8fca0f54d14d69ea873532ecfa88021a279dc51ca6daf70a0c5a8a9c753a073e7ae2a4765abc10b62d8407bb67be32050698616b20e721b3fa5d746c            18009 main/binary-amd64/Packages.gz
+ 90a60fe3c92af6e154c29e11fefdd4a372b93ba0befcf76275e858b5f3e4ebff1c467b70607cf82aebbec56905d25a4e12d27cfa1d97c36b6cb982cd5876e2e2            75151 main/binary-amd64/Packages
+ f45494e7a8cd23a427b383199024c1cc52b28ce2f13d476ec9391d9d41ffc31bc9638d6fb9712baf88b9a820d3da73a6f6c7aa4483a8a1bdace87a7fcb4428d1            19829 main/binary-amd64/Packages.gz

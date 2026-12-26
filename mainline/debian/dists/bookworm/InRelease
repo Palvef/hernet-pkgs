@@ -4,33 +4,33 @@ Hash: SHA512
 Architectures: amd64
 Codename: bookworm
 Components: main
-Date: Sat, 26 Dec 2026 02:19:34 +0000
+Date: Sat, 26 Dec 2026 02:25:27 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: bookworm
 MD5Sum:
- 41af0fafda415efcd4e7b6048054e4ef            69133 main/binary-amd64/Packages
- aed240d1a1b0663e59d847d73d477489            18020 main/binary-amd64/Packages.gz
+ abcb74bd6e024cddf4c2fb3db6724341            76530 main/binary-amd64/Packages
+ d78836b9b807dc36e30af59e950fa69f            19833 main/binary-amd64/Packages.gz
 SHA1:
- 62b28539b08366247a7a5e056cc11b920f184460            69133 main/binary-amd64/Packages
- 993d2a6cb4316ef45f1891078dcd4734286c906c            18020 main/binary-amd64/Packages.gz
+ 718886e9041ca696221c8cb856a8e48a9a31b3d9            76530 main/binary-amd64/Packages
+ 9a7b7357db0e86ce85c4fc71e6559885d2cb559f            19833 main/binary-amd64/Packages.gz
 SHA256:
- 649aaa2231cd27e7865e5cccb0dd51aef43b3b74abb5c88a3598e13367d3b6d0            69133 main/binary-amd64/Packages
- 351195fbc262fbc7639baaac2f5313e2f63a6e84416746d661b53699a41e7412            18020 main/binary-amd64/Packages.gz
+ 363f33619953d4825d0c6f5f2adb1d8d387c58b170eb6d805bd35b415b44971b            76530 main/binary-amd64/Packages
+ 1cd0efdde87d53ea721e541210383b8aaf865b0f714bbdad6b543e64d91b7515            19833 main/binary-amd64/Packages.gz
 SHA512:
- 686bc569cb4c238a64670cd79ac35b4a042e3efbb42cad00558e6cded13dafd65158a5eb8ebe4de43bf813793f5bb4a52d363d7c13674dd756df4e3458f6e32f            69133 main/binary-amd64/Packages
- 056c57014df18a02f17038eb21b35c84dd59e827ba1fb8396ba74c0dac1507e82b007c95833399f3567cec5a36bb8bf58d976b75f2c78cc1cbe4808fb7d515af            18020 main/binary-amd64/Packages.gz
+ 356356f8e33eff59a97f5ca28f1ec9de1c3b8edf0d60355982515b7cbd0668c16117aea5ee2f43cb35b69590b9e98ff723fc3ea7f5bd6e9dc62cf28022d819a8            76530 main/binary-amd64/Packages
+ 5975bf7f7645ccebde284948781bb688a1b270d61783121f928907c88438ae4a0bc2974839c2c0fe5b8fb34976e5f573867776fcaae003f51a64b55f650df983            19833 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsvJDYACgkQtWh7jQGC
-sxK04Qv/b8Mf9wqwBYfNt1v/Jnp2TZGsIyWfsxtW55qbqReoJF/NnfaDrshgDF5K
-g2mEDD6xgPBbLqDWqytBFR5vP0JAe2b5+QdaJLYw5CFTv6zfzJxT0y+hi75FDeIO
-x6h6TXqV+aWOBwoxz3AULYYfWv7PUiKmJnCDtALpEuaKQH1CbT7vQVOHC+uDVLhZ
-PBDt6DbzcRlgOg1ScEnRhCnVPmjnD8h5pN1v3AUcXUVSjM7eahjaWp/LTsklZ2UA
-4HenL3Vs/PrWfbAQKx9xstXMzt4VIeeIWUk8+U1zV+PCYEls9OzYJ2o61UJRgtt8
-/jvdpvJY4FE3OauwE7U3BKpD+hj4egUBKrU8egle7dfhE6FuV7RCaOQ0/sH34W12
-IB5xags3wvosKlyfPxH8fWUkhHmm8Du5zq0vJzCIcNeee7vncYW5wCtboWC41Xz6
-c95nC5TyvheE96vilR1ZbL/4utH0SVRY2d86bFcG8bWwxEZAakEOGjFgSOrTveUS
-7LcPHqP1
-=z20V
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsvJZcACgkQtWh7jQGC
+sxJ04Av/XnP77gBO6sIzpYUeEcu4fuL/3660+6SuuUH+Xh7m99+rQr7Npwi+iZ9j
+ETiG2n9nN452qBPvaVzWOuVMNPvj/8YywWz5iqGrf9GfxxHypYJUSvBKXcmAOkKo
+48SRGEq57Zav2toa4aKagQA2+/j1D6QIdZzMdn34gZWXJJC6W5r38jxaLCBcSSqh
+PYfrFTGMpc3RoESbY8S4UfQoV7/vuRRYafkbs5TQ0m8hZXe23nqZMePC6esnhWFx
+YfG5hOck1Ln3NkAk5d4GhGT9FJtbxE+BSMbvVkQ7/7Im1c7upLTjqDcUxvJYbLas
+1cKBWS4u4pIRfCIKTL5Rrd+oMqK/Ks0VXqf9aG0+TeOLJxpauChS0k3NySxbE1gy
+9S6UXSbzAkWl9YKVb2EURB5mNnZ1AvH2jM+hR8JdMRNKJnBRxiyUVLXgwS7o63pP
+4z1YD4S0NzE5d9y0EikoB6GCzaBKpYMnjL9CbfqZC/ZCWnWzKxVpUXnIrhx+sK7Z
++bp8SSC8
+=X16d
 -----END PGP SIGNATURE-----

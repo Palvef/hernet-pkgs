@@ -1,1 +1,1 @@
-{"rss_kib": 5436, "received": 59588096, "mode": "guard", "http_errors": 0, "max_http_ms": 0.88, "requests": 159}
+{"rss_kib": 5596, "received": 59819520, "mode": "guard", "http_errors": 0, "max_http_ms": 0.41, "requests": 160}

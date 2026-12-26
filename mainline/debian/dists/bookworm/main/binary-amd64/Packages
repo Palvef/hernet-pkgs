@@ -52,6 +52,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-lua-libraries-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: libc6 (>= 2.14)
+Filename: pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 186760
+MD5sum: 4f94c7c1fda007163a93aafaa1d3963b
+SHA1: 3f03204a6f009c7d7d9a2fdee4f7d044795ecc5a
+SHA256: a8eb51cdde27f8d10c30e247a61f5c2446189f64aace7b26ab1c71eb9d33bdcf
+SHA512: 0cf44d8864f9c4352b5676dc5e1c223b6ccb99a99dd51ec712097921b69cc77b2b9679be367ecc1b836bbc1a68be002cf4d9c183e34cbc502caa85e70bf29f1c
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-lua-libraries-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: libc6 (>= 2.14)
@@ -152,6 +165,19 @@ MD5sum: 3c5156a2fc78c59888455e7ef8e4b27f
 SHA1: 4766ecc4fe3a5aeb092a300655b74dfdefde5427
 SHA256: 06e14c5f81d4a27c73322497124eb934ccfcff1c39827c4d42caf805707faa15
 SHA512: d20ba9941f163ba6085702942bc64d6dc37d1290c204d4fc6bbf214348d732c279ca1fc534618a0b8b5652aa9bfff2df0a049a84560c70531651d4ad69fbbad7
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-fancyindex-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.33)
+Filename: pool/nginx-module-fancyindex-ha/bookworm/nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 123896
+MD5sum: 67e0635b0cfe8d49c472415fc8bf60de
+SHA1: 63cb3755b670d1299112c62313a15ed3519863a4
+SHA256: 50b1cb5706527181eb9709593b5974e7582c69bd7f9486ad060cf5d8ea4898a6
+SHA512: f9125d9ad1ceb9e67a1cd3d8c3cf61e3041494a8fe1c87bb343b137e8861f0f90c969a999182f716cc9dda295887ab6ae9f760725c010e7eef97559d81d7620a
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-fancyindex-ha
@@ -260,6 +286,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-http-geoip2-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Filename: pool/nginx-module-http-geoip2-ha/bookworm/nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 114788
+MD5sum: 7476f32be3db587d568846e55feb4b09
+SHA1: d134d33db2e0781106f7e0661cf278270ca55dda
+SHA256: 285df48d91c3382e096883ab7ea6fafcb1bc2449475cb22cc683a6bb6f38070a
+SHA512: 5b9f33e95a202cd5cba50be2cb210f62cfaf55bb208d91552e43697e8b1709da05cd1d07c8d6513cfe80dbdc115364a532b9fbd5cd1088472cef109fc99a591a
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-http-geoip2-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~bookworm), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
@@ -360,6 +399,19 @@ MD5sum: 8f40e663bdbc375f0b50343167f2f5ef
 SHA1: b0f4b63e8399ffd091f7ee8b515f4341ccb0cb03
 SHA256: 1cc905fe4f27bd4f237a2920baa9a5363e7bbff79c4bf89eacf5aa8d4ec467c6
 SHA512: 5adbdea5859adf0ee1eb6db701b67dc47847880799ba51aabfb1e2ed7d52fb52ccc22b7bbbe3a69ffb478340eaeeb37878b8bc236692e9302e30108ba21d2885
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-http-njs-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.35), libxml2 (>= 2.7.4)
+Filename: pool/nginx-module-http-njs-ha/bookworm/nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 1558656
+MD5sum: 6fc4261a8a522288c3c71d7fbcd4b172
+SHA1: 4a54ccb11a02ce32d96574a241be186bc7a6d886
+SHA256: bb294bf6c6b069f8cec3fc60dfb101fb596850f8f97caebe807ebcca80184053
+SHA512: dfaa16d10614a06c3d7feee93bb34ec65fbc4176573558a8dd2de241b12cca2404fb0990880fa7967ffb5be7f3e4cfa4a4d53d6bdb509ce9e99cf8bb35d66c46
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-http-njs-ha
@@ -468,6 +520,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-lua-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.3), nginx-module-ndk-ha (= 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5), nginx-lua-libraries-ha (= 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5)
+Filename: pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 1970484
+MD5sum: 6debcc4f2ded82c059e4e10d3375319d
+SHA1: 3729888b16c2567b08fd80741be092ec63082342
+SHA256: 7b8ea44455fef0c5f1f4e3b8cb4ffff439c4e5cac4cc8aa3ceb17b076bd372e8
+SHA512: 7e3803f12a5b749635b8e273431840f5d7398a745794b05b444f5cc0b2f5d0196f4b432d61f270f1f09b9c05e86a11c9da4cf402a097bc2feaf6f1c04dd09870
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-lua-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~bookworm), libc6 (>= 2.33), libluajit-5.1-2 (>= 2.0.4+dfsg) | libluajit2-5.1-2 (>= 2.1~), nginx-module-ndk-ha (= 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1), nginx-lua-libraries-ha (= 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1)
@@ -568,6 +633,19 @@ MD5sum: f6acfe8048dfa00ec2ff312faecbd101
 SHA1: a488f8dcffb7ed59dd9688a108d39a1400e80e38
 SHA256: 243e9e4a0f2c5b7b0f8aecfb3f7ae50343be9b5342eb1d4d3aba895020bb06ad
 SHA512: 41c308c289ff33d5664f04e2fff067b03b52e82480091f493b91b8c0f56cd5e932cd41d297a50c0b53a04e01b5f540ca4a06b8647c7c84eab93e8396b1273b46
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-ndk-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.4)
+Filename: pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 111976
+MD5sum: 99d7cfe17badeb53ae157b5fc1462515
+SHA1: 9bfef4d6ecc53b0cf8fed33fe03b62870a501b91
+SHA256: f5da6679fdc03f8b8fbef133f199128b5178fd81b19aa011affbf0c1bac25b1f
+SHA512: cac1ed0c53ae6eb044f85c8edc2fac6477a7322b0f551b56262ff24615924f4928767c196d66d8b0691a80a83d5767a1e8927c34dee57632e82a43468ea1f555
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-ndk-ha
@@ -767,6 +845,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-stream-geoip2-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Filename: pool/nginx-module-stream-geoip2-ha/bookworm/nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 104084
+MD5sum: 2b62147878eba1c3191340db7d385d38
+SHA1: 5571b9037be26b9d962f934050f19ff4e339fb25
+SHA256: ee1ce3da21a8ee91a9bc1dd493bdca2daee9989a143176d65e08b673ee927d55
+SHA512: eec3306d66e3337e4a3e9912620235dfb49b7ece59ec886bf7612445b7af3d6e167b7a0a520d540faa98f93ca5c156da541489d424db2b5d3c4ebd1ee0494506
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-stream-geoip2-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~bookworm), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
@@ -962,6 +1053,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-stream-njs-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.35), libxml2 (>= 2.7.4)
+Filename: pool/nginx-module-stream-njs-ha/bookworm/nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 1520676
+MD5sum: 662e6e3f234d1882e5868e88946d18c7
+SHA1: 154619e928f8074e57850089218d8329259f90b8
+SHA256: 5fb0fffab9961a7c5d9807d63087470412fb30680fa3012518c1b9486d027fc6
+SHA512: 56719ebc7750fc538ad52a48e7e3ce4087589e6761aa89ee809e801dfbe93f8f399eebc7a59fd0cda857ee9d860bae2f2f25f94e39a2718094a2fd11252718ca
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-stream-njs-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~bookworm), libc6 (>= 2.35), libxml2 (>= 2.7.4)
@@ -1066,6 +1170,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-vts-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~bookworm), libc6 (>= 2.14)
+Filename: pool/nginx-module-vts-ha/bookworm/nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 264916
+MD5sum: b9e7478503540af996387cc188c3a4a3
+SHA1: 6879b217fe45aaf470c6ba8eec25c3b0b1024fd7
+SHA256: 125f3b2e8d1c94b6fdd238e89017def7300850a436468bf210180a58d0e9b993
+SHA512: 23fbed7660ed2fc634ecd21eea8abe0bdd59eef575934641352ccf8496808f70b8c7f72410d0982e6ff2dd5cce26f92fd1b3bbfe1d1bdb7c14bd991d81c7c20a
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-vts-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~bookworm), libc6 (>= 2.14)
@@ -1166,6 +1283,19 @@ MD5sum: 9ee54d6cadb2abe559262520ca8b3f83
 SHA1: 5d77329dc6f57733ddace6bfa40083b1a7831046
 SHA256: e682691e86f39cce793aa82a19ed78a0dc63d2ac285de4b179655674afdd9a2e
 SHA512: 447bf657d364a0398a474ee7c7c603361e29791cb3eebce5871985e5211faea1479fdc0870d796385d48205676867519d88ffb1e5cafe339afbfb723ebe3e21a
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: njs-cli-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5
+Maintainer: Palvef <packages@palve.moe>
+Depends: libc6 (>= 2.35), libpcre2-8-0 (>= 10.32), libssl3 (>= 3.0.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Filename: pool/njs-cli-ha/bookworm/njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-5_amd64.deb
+Size: 1222252
+MD5sum: 219e749b99751951db830caaf0312c7a
+SHA1: 363e8ce4cf441c106f49678c621b8c02f3a160d0
+SHA256: c323cabb142949f0a1b05969849ce187900f8aaee2282773357dc25e3d44a4da
+SHA512: 7c392bf053b5735ebcd8a8078c4c31690c4088069622f452ac7e4cec19a4aba111b2aa19c1e86aa04496009ad7bfbf5da419eb948f006145dfecdf595cb0542b
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: njs-cli-ha

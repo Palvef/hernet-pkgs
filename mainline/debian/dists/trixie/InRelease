@@ -4,33 +4,33 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Sat, 26 Dec 2026 02:19:35 +0000
+Date: Sat, 26 Dec 2026 02:25:28 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: trixie
 MD5Sum:
- e4dc5936c9a11d5266787062cb269dc6            68440 main/binary-amd64/Packages
- be4639bf6cb549433cd5cf7daf99da23            18014 main/binary-amd64/Packages.gz
+ df028e9058118cfd00f536d1f4db3246            75760 main/binary-amd64/Packages
+ d373262b60dc90c90661456275480f8f            19842 main/binary-amd64/Packages.gz
 SHA1:
- 3009da5b63b1e71406b3e1b3f4be3a5e38bf1920            68440 main/binary-amd64/Packages
- f6b426103a8b509260d7a8a945ac93c1ea3d8796            18014 main/binary-amd64/Packages.gz
+ 6067a60cb73920863bf71cbd73c36a4b2544334a            75760 main/binary-amd64/Packages
+ 78cedfd36597b8a298dc5a1662b1156c4f2a5459            19842 main/binary-amd64/Packages.gz
 SHA256:
- d545b3a16aa06e036f7761c15bd872a88009951a87e49626bc4ec77ff5771a01            68440 main/binary-amd64/Packages
- 3ff1004fe992880b64c822479bdd8c492d984874eed94bc59736bee66143dbfb            18014 main/binary-amd64/Packages.gz
+ 06ee741e0b7fa6f93143303099a4b42c8d93da6892fd43ecd0f1e9094a7aa733            75760 main/binary-amd64/Packages
+ 108ed36b5f32583adde4d5c08cf3113107e717cf32f20cac64044eb2ad9f0cd1            19842 main/binary-amd64/Packages.gz
 SHA512:
- d4b227bc241064b5c32722710df46d4d3c66709bf2139516bcc017a0ba134ab4d438cfb724371766f8c09051c7048dda8e819f31e795995b0fcd662ba0b8ed81            68440 main/binary-amd64/Packages
- e4b3c1c29ea9c1d9d87f17c33bba3903279aa8be338b451ad9258b7aef51dd72b1ee589a724b9c646bacaac57bb1c61b7fc193ed65e9f9cab075b29c3a908252            18014 main/binary-amd64/Packages.gz
+ 3039a66db548dc546871191d9599f6d48c6ab4e6fbf8633292a97f5de83316ed96dbc7b25cb8c90d68e5d4efafb440ff9569623c692662b30bea6a03f3650668            75760 main/binary-amd64/Packages
+ 25d886fb26042958370a89858f9df249f321eb22abbaf0b5232a13e73bb7b7d1a002a0828612f6ad7fa120cda63fa1c9339ba26ea43eaeac2e28d7e28ae7e69b            19842 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsvJDcACgkQtWh7jQGC
-sxIotwv+JdvLmrsN33XFI/ziZTMQ6cNizIFYGuRdgLY5AskDKGwya8AZ3yPxZcoB
-JzEL286qho0tSIvGY/pAH8gOb3LV0ogZP3UCBCEf7G3kj626s3dwS65NRzHdqKGR
-goIpczh5+adpQ+w2fWbj0HVt0BAyRN2OyjoLl6DFJkLTx4dXL7BZmzvQwxnVzmPU
-l5atLt/dStFkKV2vr5/34MtuFUkCKcvHEyDEu2uDJx2GJVaCCOVHID/rwu4oQPzF
-hH5WRNOReoQSBUJkLk0qCSj8XxeND3edoBM3vCL4LaXeM7guZUGbSRafSFv7aGvC
-aaSozv1xnRnj1e1ao80CZDh8CZ99UgBong7j9t2VCB8FO9jlkMCn2h5GQuONWJU+
-g7O+37wCAsDgzDzEALr8YQvifGHy7mi8GZbY5uNmldJQhDwSeWe8VPtPtL/7RYXV
-jWnbM3JR+IHBOXGLT/KPRWjVCaXrAtQ8LxkWPv7AvZMh2pzvv3WK/Rz5JjIURgYB
-oR7+r7Bp
-=QBO4
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsvJZgACgkQtWh7jQGC
+sxJKtAv/alaaJTbWVu1ZwJGA319RcchPQudcbLgj4cS7fpb5B9AmmvTFCgGMJUT5
+J0/rscrR4wr0WZ5jCqZ8LKUDhvf9r+rs02rRkln+JVtmIrvItKWk0NRyd7+jcFGu
+IJse1D8ulGwqLABpcktF1o6fIz/egNcwxDoNzU9hxl85or3r88tGa0WYl5pjEIr5
+ienHXOjnVbccT4Okg6mMdGLVAT30/0YyL1b3uJ23C1HoOOhL91QP7NDRFYJzdEnf
++SWAIHMP4WruyTZT1SPXPK8xUWz6T9QFm5wxrdHrnhgZX5XWdVKt2pZWQOjPcudS
+QpcybtI/Z8Vn899PCxLjYXe8+BjA288Hno06A/9TF0lGB9pchtm43DPfjX5DVDSk
+NnB9rHjC7j92qoYVmvVwnTVyureGCsuGEzfj+UoF7TbRTIBarg0vcHmXwkfQneHI
+tsZ0q+OX7LxWdZDXtEPpIgE8wRE1h+wG8xxTfgTIWqJKTdc4DAfNLjXQHIa4LTfZ
+N2efQhWu
+=34+R
 -----END PGP SIGNATURE-----

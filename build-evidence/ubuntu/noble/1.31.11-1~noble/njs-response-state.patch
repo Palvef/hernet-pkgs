@@ -126,3 +126,34 @@
          }
 
          ngx_add_timer(&dict->save_event, 1000);
+--- a/nginx/ngx_stream_js_module.c
++++ b/nginx/ngx_stream_js_module.c
+@@ -2152,6 +2152,8 @@
+ static void
+ ngx_stream_js_event_finalize(ngx_stream_session_t *s, ngx_int_t rc)
+ {
++    ngx_stream_js_ctx_t  *ctx;
++
+     ngx_log_debug1(NGX_LOG_DEBUG_STREAM, s->connection->log, 0,
+                    "stream js event finalize rc: %i", rc);
+
+@@ -2166,6 +2168,19 @@
+     }
+
+     if (rc == NGX_OK) {
++        ctx = ngx_stream_get_module_ctx(s, ngx_stream_js_module);
++
++        /*
++         * Core preread skips its phase handler while a read timeout is
++         * armed.  If an asynchronous decision dropped the last read
++         * callback, resume the phase without waiting for another packet.
++         */
++        if (ctx != NULL && ctx->preread && ctx->in_progress
++            && s->connection->read->timer_set && !ngx_stream_pending(ctx))
++        {
++            ngx_del_timer(s->connection->read);
++        }
++
+         ngx_post_event(s->connection->read, &ngx_posted_events);
+     }
+ }
