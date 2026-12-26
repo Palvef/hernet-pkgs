@@ -23,7 +23,16 @@ http {{
  js_import test from {root}/test.js;
  server {{
   listen 127.0.0.1:18081;
-  location /lua {{ content_by_lua_block {{ assert(require("cjson").decode("true")); assert(require("resty.redis")); assert(require("resty.core")); ngx.say("lua-ok") }} }}
+  location /lua {{ content_by_lua_block {{
+    assert(require("cjson").decode("true"))
+    assert(require("resty.redis"))
+    assert(require("resty.core"))
+    assert(jit.status())
+    local ffi = require("ffi")
+    ffi.cdef[[typedef struct lua_State lua_State; void lua_resetthread(lua_State *, lua_State *);]]
+    assert(ffi.C.lua_resetthread)
+    ngx.say("lua-ok")
+  }} }}
   location /njs {{ js_content test.hello; }}
  }}
 }}
@@ -43,6 +52,9 @@ try:
     else: raise RuntimeError('Lua endpoint not ready')
     with urllib.request.urlopen('http://127.0.0.1:18081/njs',timeout=1) as response:
         assert response.read()==b'njs-ok'
+    for f in root.glob('*.log'):
+        for line in f.read_text().splitlines():
+            assert not ('[alert]' in line and 'LuaJIT' in line),line
     print('PASS: official Nginx loads all modules and serves real Lua/njs requests')
 finally:
     if p.poll() is None:

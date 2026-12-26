@@ -11,7 +11,7 @@ chmod 755 /usr/sbin/policy-rc.d
 apt-get update
 apt-get install -y --no-install-recommends libeatmydata1
 export LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libeatmydata.so
-apt-get install -y --no-install-recommends build-essential ca-certificates curl gnupg git python3 libssl-dev libpcre2-dev zlib1g-dev libxml2-dev libxslt1-dev libmaxminddb-dev libluajit-5.1-dev libperl-dev dpkg-dev binutils
+apt-get install -y --no-install-recommends build-essential ca-certificates curl gnupg git python3 libssl-dev libpcre2-dev zlib1g-dev libxml2-dev libxslt1-dev libmaxminddb-dev libperl-dev dpkg-dev binutils
 . /repo/scripts/prepare_nginx.sh
 python3 /repo/scripts/fetch_sources.py /work/sources
 export SOURCE_DATE_EPOCH=$(git -C /work/sources/njs show -s --format=%ct HEAD)
@@ -19,7 +19,11 @@ python3 /repo/scripts/patch_njs_stream_guard.py /work/sources/njs
 (cd /work/sources/njs && git diff > /out/njs-stream-guard.patch)
 python3 /repo/scripts/patch_geoip_cache.py /work/sources/ngx_http_geoip2_module
 (cd /work/sources/ngx_http_geoip2_module && git diff > /out/geoip2-cache.patch)
-export LUAJIT_INC=/usr/include/luajit-2.1 LUAJIT_LIB=/usr/lib/x86_64-linux-gnu NJS_QUICKJS=NO
+# Link the same OpenResty runtime whose headers enable thread recycling.
+# Keep its ABI private to the module package and leave system LuaJIT alone.
+export LUAJIT_INC=/work/sources/luajit2/src LUAJIT_LIB=/work/sources/luajit2/src NJS_QUICKJS=NO
+make -C /work/sources/luajit2 -j"$(nproc)" BUILDMODE=static TARGET_CFLAGS=-fPIC
+ln -s libluajit.a "$LUAJIT_LIB/libluajit-5.1.a"
 cd "/work/nginx-$NGINX_VERSION"
 python3 - <<'PY'
 import shlex,subprocess

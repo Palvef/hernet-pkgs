@@ -33,6 +33,8 @@ The website provides directory indexes, `install.txt`, and `lua-dependencies.txt
 
 Stream njs adds `s.on('downstreamGuard', (bytes, last) => allowedBytes)` for synchronous byte checks without copying the payload. Return an integer from zero to `bytes` (or `undefined` for all bytes). A partial allowance forwards exactly that prefix and closes the upstream after flushing; exceptions reject the chunk. Sending data or returning a Promise in a guard is rejected. Original Stream buffers retain native backpressure. This interface uses the njs engine built by this repository.
 
+The Lua module links a pinned OpenResty LuaJIT build with thread recycling. It leaves the system LuaJIT packages untouched. Update the `luajit2` pin in `sources.json` and rebuild the module for runtime updates.
+
 ## Actions settings
 
 - Secrets: `APT_SIGNING_KEY`, optional `APT_SIGNING_PASSPHRASE`.

@@ -36,7 +36,7 @@ for name,files in groups.items():
  shutil.copy2('/out/geoip2-patch.json',docs/'geoip2-patch.json')
  shutil.copy2('/out/geoip2-cache.patch',docs/'geoip2-cache.patch')
  for source in Path('/work/sources').iterdir():
-  licenses=list(source.glob('*LICENSE*'))+list(source.glob('*COPYING*'))
+  licenses=list(source.glob('*LICENSE*'))+list(source.glob('*COPYING*'))+list(source.glob('COPYRIGHT'))
   for license in licenses:
    if license.is_file(): shutil.copy2(license,docs/(source.name+'-'+license.name))
  # lua-nginx-module carries its license in its README.

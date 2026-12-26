@@ -37,6 +37,8 @@ for p in pathlib.Path('/out').glob('*.deb'):
   if name=='nginx-module-lua-ha':
    assert f'nginx-module-ndk-ha (= {version})' in dep,dep
    assert f'nginx-lua-libraries-ha (= {version})' in dep,dep
+   assert 'libluajit' not in dep,dep
+   assert '/luajit2-COPYRIGHT' in listing
   else:
    assert 'nginx-module-lua-ha' not in dep and 'nginx-lua-libraries-ha' not in dep,(name,dep)
 assert found==MODULES,(found,MODULES)

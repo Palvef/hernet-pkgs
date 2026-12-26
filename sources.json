@@ -7,6 +7,10 @@
     "repo": "openresty/lua-nginx-module",
     "commit": "a1ec138e98801400832fee6030120777bf9bb435"
   },
+  "luajit2": {
+    "repo": "openresty/luajit2",
+    "commit": "2769af8852a4b32687dfdfc55040c4cb4e6a8417"
+  },
   "ngx_devel_kit": {
     "repo": "vision5/ngx_devel_kit",
     "commit": "91e30eb05085e7f9762f130cbb883a0e753cf74d"
