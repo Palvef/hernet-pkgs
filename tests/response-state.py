@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exercise HTTP write failures and a lost snapshot writer in an isolated NGINX."""
+"""Exercise client writes, asynchronous preread and snapshot recovery in isolation."""
 import json
 import os
 from pathlib import Path
@@ -50,6 +50,19 @@ def exercise(root, proc):
     assert statuses == {'/ok': '429', '/reset': '499', '/filter': '500'}, statuses
     print('PASS: intact response, client reset and broken output filter stay distinct')
 
+    # No client data will wake up core preread after the timer calls done().
+    # A client completing its greeting still reaches the content handler.
+    for mode in ('idle', 'data'):
+        with socket.create_connection(('127.0.0.1', 18753), timeout=3) as sock:
+            assert sock.recv(5, socket.MSG_WAITALL) == b'hello'
+            if mode == 'data':
+                sock.sendall(b'ready')
+                assert sock.recv(8, socket.MSG_WAITALL) == b'accepted'
+            else:
+                assert sock.recv(64) == b''
+    wait_for(lambda: (root / 'stream-access.log').read_text().splitlines() == ['408', '200'])
+    print('PASS: async preread completes without another packet, data still proceeds normally')
+
     # Interrupt only the private worker, after it rendered the snapshot and
     # before it can open the temporary file. No production service is involved.
     fifo = root / 'state.json.tmp'
@@ -86,6 +99,16 @@ with tempfile.TemporaryDirectory(prefix='njs-response-state-') as temp:
     root = Path(temp)
     (root / 'http.js').write_text('function page(r){r.return(429,"slow down");} export default {page};')
     (root / 'stream.js').write_text('function bump(s){return ngx.shared.usage.incr("bytes",1,0);} export default {bump};')
+    (root / 'wait.js').write_text('''function wait(s) {
+        s.send("hello");
+        const timer = setTimeout(() => s.done(408), 500);
+        s.on("upstream", (data) => {
+            if (data.length < 5) return;
+            clearTimeout(timer);
+            s.done();
+        });
+    }
+    export default {wait};''')
     cfg = root / 'nginx.conf'
     cfg.write_text(''.join(f'load_module {modules}/{name}.so;\n' for name in (
         'ndk_http_module', 'ngx_http_lua_module', 'ngx_http_js_module', 'ngx_stream_js_module')) + f'''
@@ -121,9 +144,18 @@ http {{
 }}
 stream {{
     js_import counter from {root}/stream.js;
+    js_import probe from {root}/wait.js;
+    log_format result '$status';
     js_shared_dict_zone zone=usage:1m type=number timeout=1h state={root}/state.json;
     js_set $count counter.bump;
     server {{ listen 127.0.0.1:18752; return $count; }}
+    server {{
+        listen 127.0.0.1:18753;
+        access_log {root}/stream-access.log result;
+        preread_timeout 1h;
+        js_preread probe.wait;
+        return accepted;
+    }}
 }}
 ''')
     nginx = subprocess.Popen(['nginx', '-p', temp, '-c', str(cfg), '-g', 'daemon off;'])
