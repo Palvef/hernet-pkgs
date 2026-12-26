@@ -2,6 +2,7 @@ Lua requires the matching nginx-module-ndk-ha and nginx-lua-libraries-ha package
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~bookworm-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~bookworm-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~bookworm-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookworm/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~bookworm-1_amd64.deb
@@ -9,6 +10,7 @@ https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/bookwo
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~trixie-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~trixie-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~trixie-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~trixie-1_amd64.deb
@@ -16,6 +18,7 @@ https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-lua-libraries-ha/trixie
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~bookworm-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~bookworm-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~bookworm-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~bookworm-1_amd64.deb
@@ -23,6 +26,7 @@ https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/bookworm/
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~trixie-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~trixie-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~trixie-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~trixie-1_amd64.deb
@@ -30,6 +34,7 @@ https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-lua-ha/trixie/ng
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~bookworm-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~bookworm-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~bookworm-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~bookworm-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~bookworm-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~bookworm-1_amd64.deb
@@ -37,6 +42,7 @@ https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/bookworm/
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~trixie-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~trixie-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~trixie-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~trixie-1_amd64.deb
@@ -44,6 +50,7 @@ https://hernet-pkgs.palve.moe/mainline/debian/pool/nginx-module-ndk-ha/trixie/ng
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~jammy-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~jammy-1_amd64.deb
@@ -51,6 +58,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/jammy/
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~noble-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~noble-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~noble-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~noble-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~noble-1_amd64.deb
@@ -58,6 +66,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/noble/
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~resolute-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~resolute-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~resolute-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~resolute-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~resolute-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~resolute-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolute/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~resolute-1_amd64.deb
@@ -65,6 +74,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-lua-libraries-ha/resolu
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~jammy-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~jammy-1_amd64.deb
@@ -72,6 +82,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/jammy/ngi
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~noble-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~noble-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~noble-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~noble-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~noble-1_amd64.deb
@@ -79,6 +90,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/noble/ngi
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~resolute-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~resolute-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~resolute-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~resolute-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~resolute-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~resolute-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~resolute-1_amd64.deb
@@ -86,6 +98,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-lua-ha/resolute/
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~jammy-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~jammy-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~jammy-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~jammy-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~jammy-1_amd64.deb
@@ -93,6 +106,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/jammy/ngi
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~noble-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~noble-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~noble-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~noble-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~noble-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~noble-1_amd64.deb
@@ -100,6 +114,7 @@ https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/noble/ngi
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~resolute-2_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.10-1~resolute-3_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~resolute-3_amd64.deb
+https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~resolute-4_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.7-1~resolute-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.8-1~resolute-1_amd64.deb
 https://hernet-pkgs.palve.moe/mainline/ubuntu/pool/nginx-module-ndk-ha/resolute/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.9-1~resolute-1_amd64.deb

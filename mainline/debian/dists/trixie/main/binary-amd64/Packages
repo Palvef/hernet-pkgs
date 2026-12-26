@@ -39,6 +39,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-lua-libraries-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: libc6 (>= 2.14)
+Filename: pool/nginx-lua-libraries-ha/trixie/nginx-lua-libraries-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 186960
+MD5sum: e7dfc3527e7a7dec327c5f53da533e06
+SHA1: 6d17d9228baec851bd1ec7c2f8e96e3fa636420c
+SHA256: f7ea94924cd9da9363030831a92d1d5a523a70e27234b66b623f502ed964b0e4
+SHA512: ac5a5051ef9f69aff3596d445d33225e62bfaab4fb3b3b542200136e3fd0f9cfad4e06f9713ab21f5f4e30f4ff374182461333abe7ce961c051121678e150ccc
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-lua-libraries-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: libc6 (>= 2.14)
@@ -126,6 +139,19 @@ MD5sum: ea6a66b85e299b9161d898db3c47408e
 SHA1: abf89a223025c9e8215eb1e572439a1d2734bfd8
 SHA256: b88200f98efd2861994d3cbe45cee50d7b2647a7752d450dae16b18e7157cbbd
 SHA512: efec477ec79a8ea4781c73571795fe7b4b34cc285f6358d4a4b62797c39f604eae4964b5a9035b61db49e0fd5086548a01a5920715b577162a8693e9a5cec32d
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-fancyindex-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.33)
+Filename: pool/nginx-module-fancyindex-ha/trixie/nginx-module-fancyindex-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 123192
+MD5sum: 1417801c4fbeac6e39ff68d47e10752a
+SHA1: 83606a0842ee6e85a01479191c84b7f05fceea22
+SHA256: 76dffd07659a1e47462be87f5d70ab05196b36d582c99b383953a7236c487572
+SHA512: fecf9e56840fcb64f9aeb3e25289e7da4d62c2aa797443d2a8ea8515b18d66ef13c8c37d59d3953c0831b1398aa84c0a0118c00bf7f86b8947881606af9dd59f
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-fancyindex-ha
@@ -221,6 +247,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-http-geoip2-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Filename: pool/nginx-module-http-geoip2-ha/trixie/nginx-module-http-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 113816
+MD5sum: d6e7bffcba7f1658474c0ae730fa9e9b
+SHA1: 1e6c305748f2888442b0bdb988e6c3749b9847fa
+SHA256: 60c74428dfeee1e3f35c85a0c8c71e4159c915ff6ae6d9894e9c8e1f06854475
+SHA512: 95e45bfdb9fccd1bb4131f7740d20c797eb434b4259178a75708aa122b67a2e13b30ca5fa9f166858c4c75f19d90c356e14ac83ff4848774dd2535e85bc7a2e0
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-http-geoip2-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~trixie), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
@@ -308,6 +347,19 @@ MD5sum: 9ec6cddf709cbfa904b08a016e5f94d3
 SHA1: 8a3a2f9811c5f0ab22a2673e96da680735698b3a
 SHA256: 64ac3559fda644990b7da65ea43eeb5fa04125ab72f6ac468a2aa7bc9bec16be
 SHA512: 37fed6ea6def7c4c25455d0b6308df08d6d919e945f7f8b5cc74b722cbe73897facea7dda0fb05e5fe91543e94bdda2be85299820b2e85ceac2430b332a86438
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-http-njs-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.38), libxml2 (>= 2.7.4)
+Filename: pool/nginx-module-http-njs-ha/trixie/nginx-module-http-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 1558216
+MD5sum: 94353953d8efcaceab95a39adcb036fb
+SHA1: c52d14a3dfe919aed5cf317bce1016783ea37bb3
+SHA256: 2bc557d2b9f1de43934ee8c82dd22a82ac81de230b7df73538c6f50db5016b84
+SHA512: dacebbd2e84b59e4d9a401a80efbca49d9b7fbc07d1a4aabc73f3c5ff1ad76b48568ca896cec92d5e1aa8ffde58de3b5223921fc78ae97e93fa883d5c5ba65bc
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-http-njs-ha
@@ -403,6 +455,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-lua-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.3), nginx-module-ndk-ha (= 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4), nginx-lua-libraries-ha (= 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4)
+Filename: pool/nginx-module-lua-ha/trixie/nginx-module-lua-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 1967524
+MD5sum: b4d5e98acb56ecee23810596188f6dd6
+SHA1: b8ce682b777daeb53fd052488d302f303a29b7a4
+SHA256: 96f674a575a4582a0f6454d4e23fc9a338cc8fabd23a5e22a6cd6f4cd5480c2d
+SHA512: 65f6bd19fc09b2cafb147f6d71366e9cbb7ef57aa3a199a5c05ca950a44c9b022858ed8dec961415efbde4c23f56ceedc0e3c5ea9d5df9d885deb30f8bfeb369
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-lua-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~trixie), libc6 (>= 2.33), libluajit-5.1-2 (>= 2.1.0) | libluajit-5.1-2 (>= 2.1.0+openresty), nginx-module-ndk-ha (= 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1), nginx-lua-libraries-ha (= 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1)
@@ -494,6 +559,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-ndk-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.4)
+Filename: pool/nginx-module-ndk-ha/trixie/nginx-module-ndk-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 111168
+MD5sum: 3fe80e7443f27b2cc5494613afb6b46a
+SHA1: 592f1885ba2436b98272a419a9e7fc53b3f15053
+SHA256: d23837f22e88a5e3c5fb81a80c947ddbe8a17368ace4cde73a88645a374ca020
+SHA512: 8fbcd909730f7860378f34e031785df313c4c336a20e6d6cfeb32ff94f53fa2dba08ce4f06c9535a21de385861309b7b5855c3290a7a257aaf83579331e3370c
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-ndk-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~trixie), libc6 (>= 2.4)
@@ -568,6 +646,19 @@ MD5sum: c0ffbe64b7f37377e3ce06603825051c
 SHA1: 1bdb0d052a5b78861361114292d616394106c70d
 SHA256: 3588474f0d8e8b898482811d9fae76baa6b58014e4327bf9fcc4f4866027cadf
 SHA512: 271abcf0e6844ff9b54f300e42b00a9cac42f1283bf6bd6803a57a862a08e5590bace7d83ff9e496277d093f5c8c11f980a5f0d86db926311cfa47bc3b8716fb
+Description: RTMP and HLS dynamic module for official NGINX 1.31.11
+
+Package: nginx-module-rtmp-ha
+Architecture: amd64
+Version: 1.0.3+rtmp1.2.2+nginx1.31.11-1~trixie-r3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.38)
+Filename: pool/nginx-module-rtmp-ha/trixie/nginx-module-rtmp-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~trixie-r3_amd64.deb
+Size: 452372
+MD5sum: 1cad159b82b9392a45950b00378bee0e
+SHA1: b80a9fb12fdd35753c496d2b400b3a62c5c134e6
+SHA256: ce31991a063936368a8404cad5b85c9801fc8aa7a9876a0f203dfac68ced6798
+SHA512: 288ce8527f588b47edb22f1653c12ec0d8a04d3e233a0b4a4e06ff710e0bd7a12d35d7e29eaf250dc161f905a6c0660a8eb4735e2f0d0cc2e6690f604881e9ac
 Description: RTMP and HLS dynamic module for official NGINX 1.31.11
 
 Package: nginx-module-rtmp-ha
@@ -663,6 +754,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-stream-geoip2-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
+Filename: pool/nginx-module-stream-geoip2-ha/trixie/nginx-module-stream-geoip2-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 103148
+MD5sum: 2f3d541e9b52bd04ae1d3c17d1aa4aae
+SHA1: 6327725a9070d62c895a339bafe2cc5b0e368381
+SHA256: bcfe949156b8f033d8faa87571181966e265d0383d8562cefb617de984940aef
+SHA512: 5b53870620515eff79b0e4047781c782080054f26e4b80bafc44276b8d492f367a9ef71a535ba8ff2a41390a36d46bc94d8d93e4fd60f4fc906267b23021a371
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-stream-geoip2-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~trixie), libc6 (>= 2.33), libmaxminddb0 (>= 1.0.2)
@@ -737,6 +841,19 @@ MD5sum: cb40361eef5dbb4777cb1cf11d6874ef
 SHA1: 7f4ea0bf57fa04e58f1ce544d6ce2437552b6b4f
 SHA256: dac061ca041bdd0452eef268acad125e227d32ea583e59732799f03639e4680a
 SHA512: f382baada1583e59ba0691bceee54a4f04603879223b41dcf3be9f37bf58e880dc198e88ad92a1a2601f6f02e4809237998db406d5ac3340adad89130a95f5fb
+Description: Official built-in stream TCP UDP support for RTSP TCP forwarding for official NGINX 1.31.11
+
+Package: nginx-module-stream-ha
+Architecture: amd64
+Version: 1.0.3+rtmp1.2.2+nginx1.31.11-1~trixie-r3
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie)
+Filename: pool/nginx-module-stream-ha/trixie/nginx-module-stream-ha_1.0.3+rtmp1.2.2+nginx1.31.11-1~trixie-r3_amd64.deb
+Size: 3332
+MD5sum: 100380c95244aedfc68897b51a2912eb
+SHA1: f3356dfdcada2768f7dda252aa2b923f849c5ec6
+SHA256: 79c74f86c5540674daa43d989c86efbc28cbb72e79310653aef679d134a069c8
+SHA512: 651a6d8312751261fb58fb6916479dbd6145fff51be743bdaca4374c39a4d2842bedf87bcfb9c40404065d3750e71d8a686dc263d0d95b96e96b6b358925f0da
 Description: Official built-in stream TCP UDP support for RTSP TCP forwarding for official NGINX 1.31.11
 
 Package: nginx-module-stream-ha
@@ -832,6 +949,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-stream-njs-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.38), libxml2 (>= 2.7.4)
+Filename: pool/nginx-module-stream-njs-ha/trixie/nginx-module-stream-njs-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 1519132
+MD5sum: 3ca8c325fafaf71536e5331db9f99e1e
+SHA1: 2d4ad2034357c9cbe48c2a348bd947f0cbb29e81
+SHA256: 3cc9e75a2700669cb31532db955fce76832ba608e778bfbb522a1a5ca63a6c9f
+SHA512: 69f73c7ed1cf8bd5f79db3333bfd2de0cca27749980347ce31adca745aadc5c7d9e67f9fc42eb95aec0cf7590168111adc6809b35fd529c0b1c6c161e1439f53
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-stream-njs-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~trixie), libc6 (>= 2.38), libxml2 (>= 2.7.4)
@@ -923,6 +1053,19 @@ Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: nginx-module-vts-ha
 Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: nginx (= 1.31.11-1~trixie), libc6 (>= 2.14)
+Filename: pool/nginx-module-vts-ha/trixie/nginx-module-vts-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 264916
+MD5sum: 69a31cfb144e731b91edf889d2180a5c
+SHA1: a83c7d2a4d0aa4e7d56484674d07f61740a5108d
+SHA256: 662a9cc7c3b87b29b6fc5f944b9d9c77cfff53cec7c4b98fb6db6ff31b679c19
+SHA512: a64e07938825ebadc9aa3a39c71e7dab77068baec3a05a0778bd8565b8cf265cf48c8e3f0ecdb6add9806878a809cf8164638aca401d3f5691a1e90df29f6b06
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: nginx-module-vts-ha
+Architecture: amd64
 Version: 1.0.3+git.a3aec77d+nginx1.31.7-1~trixie-1
 Maintainer: Palvef <packages@palve.moe>
 Depends: nginx (= 1.31.7-1~trixie), libc6 (>= 2.14)
@@ -1010,6 +1153,19 @@ MD5sum: dc647e9090514e86b0144ddbe4ffa8c2
 SHA1: 813e54bc162802845a6b474dcec7cf3a436d91ce
 SHA256: 1d629912f9a411a81e73d53774ce5e08c175da1a626807942602dc589b672f3c
 SHA512: 28d029975d1c66450c0eae985916d1a2a132ad0a56a20e46881162bcd11f1ca492285f3174cef0f519f68d44c6d1af92a789906b6b00f31b986e6e653bb0654f
+Description: Hernet Packages patched modules for official NGINX mainline
+
+Package: njs-cli-ha
+Architecture: amd64
+Version: 1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4
+Maintainer: Palvef <packages@palve.moe>
+Depends: libc6 (>= 2.38), libpcre2-8-0 (>= 10.32), libssl3t64 (>= 3.0.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Filename: pool/njs-cli-ha/trixie/njs-cli-ha_1.0.3+git.a3aec77d+nginx1.31.11-1~trixie-4_amd64.deb
+Size: 1232756
+MD5sum: 40f0ab9b64370f39d705290c7b6d6560
+SHA1: 309c9d719fd6d21ef44e0574a9d082e70bc335d7
+SHA256: 04d0d331ee74b72aa1b8059a9eba7d0ab80c77495e62e3839277a07cb23d301d
+SHA512: 3a2b766722aef72695d6cb391792913b50954dd4fba2e4f457013e56d61f2b4c23d3c3b1318448db7d1acb4838d4b8294a44358684d80961dc8805c7e851e04f
 Description: Hernet Packages patched modules for official NGINX mainline
 
 Package: njs-cli-ha

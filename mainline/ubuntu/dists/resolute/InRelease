@@ -4,33 +4,33 @@ Hash: SHA512
 Architectures: amd64
 Codename: resolute
 Components: main
-Date: Sat, 26 Dec 2026 01:44:02 +0000
+Date: Sat, 26 Dec 2026 01:49:10 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: resolute
 MD5Sum:
- 6ff1f7ea5cbcf0cd10d039a684211dda            60460 main/binary-amd64/Packages
- d03214c69ca1d18b4d528f0fa6d1613e            15838 main/binary-amd64/Packages.gz
+ de39bd6b01bb6fed485a45687f491c8d            69288 main/binary-amd64/Packages
+ b74ca8f34da35cdbe237c155316bc35b            18010 main/binary-amd64/Packages.gz
 SHA1:
- 14cac6d133e073e8aa78637a6235d5c82b74e996            60460 main/binary-amd64/Packages
- 8d442dcb308cd012509fd1260bd466546b4103b7            15838 main/binary-amd64/Packages.gz
+ c8768df8173839a1eb1fd2750c1c3a4b6550cfe7            69288 main/binary-amd64/Packages
+ cdb5b2d9477e13fda7008a5a42d7baada05531bf            18010 main/binary-amd64/Packages.gz
 SHA256:
- 6a07672a78aa8010b3183c8a6f538c733cfd79738c71b442869d1d40b5a059af            60460 main/binary-amd64/Packages
- b27f437953a866b66bf9f2b0cf9b8af75855677f64927c693b87004fdf858c48            15838 main/binary-amd64/Packages.gz
+ 25abe97386c0992674cde42b5ca2c815a7cacadbf6c7e32b1179b3878e96d945            69288 main/binary-amd64/Packages
+ 4f70c81533b71010b84407deea32dedae7f6dcdc0939bf4a5235b77a300930cd            18010 main/binary-amd64/Packages.gz
 SHA512:
- c94034ccd78373b4915b0e423255bf8bc9e5f9c62214dea9a634060f540bb2e9ead1693cfbf7a7d034d52222b603150a420773e7e8298b8d4340edd18497ffea            60460 main/binary-amd64/Packages
- 92e293346192bef4e191b6f2e2c3403427aa4ed3172b14d938111cdea5a0c61fe92dacaa98793a3e5b0ae8f6513804089a3f5f2d365ce5e6cea412c99d50840d            15838 main/binary-amd64/Packages.gz
+ 174df8dc23aa23969d18ca50dab0988d76af9e7f8902c1c04ca087abd2b8ac82cf6e34617c27ba88ced3bcee69e52bbcd89c021c409d5feff5c02cd90fd8f6a5            69288 main/binary-amd64/Packages
+ 22f23bd65958f9c4d2a3b87aa5042e52fc4d99e86fbdc5997f1cf315f571c5be680b69537920d31f4d551f4e63213da071bb0fab33b7e33e3ce11c723bd518aa            18010 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsvG+IACgkQtWh7jQGC
-sxKz5wv/eVWXXnBHI6FxPuAYqKlZIjl0RNXnLfVSA566sjVqFmILNV2weptz2CH9
-U9+o9wkku0zFDO+VThkf9+Os6vpaUZGCgsRIec5m4AB/Gg2uUj5eYRZGXOF4vQVj
-kfYNa+wBdceTubU5D/kUw/g/vYAulCpDOA/qGD1Rqw0NExX+Eal6psila7dYHMiZ
-byELHEwJEwjU1jRpX4/tjpvI9c/hZVZyhnox8wC9v5U/VILleNK5CkG8yMOjMEHR
-Emm6WclB0JnSgt0ifMi86TCOo1S504HZm1+UIocQdvW2q4sSsCKZhN4d/wRMDt9n
-dYdwUgYeYsgs3V8NiIlsb1QWacEco8u7XwcRSVBEgHo0CZ2SxYov7A5eAA2MtPJL
-u5PATJAczgwLbOwUi36eBLNOxlkHS0KIpHXX7eVdQuO/sn4HIbla7VaWsHVsrnwr
-PPmn3Gin/jGi4hXP1b2jq0hti6l5X3LfXihqQqmb6TPrApBcV0gjrgyGdmZ6WW48
-nhRou8Tx
-=E2iJ
+iQGzBAEBCgAdFiEE/BjAvOIYhVOP+kAQtWh7jQGCsxIFAmsvHRYACgkQtWh7jQGC
+sxL7DgwAnXQiCP96TqTPjpZP4+QHLsRtw6Hg99cgH6Ose9ykW5IQ0moDQoMrjg/N
+4CXg4vIIqQ5TKiw/IAqYYd3cyBO9HlHI4KrnW/biuO+Gj2EhbxnG5tFNu424KEMV
+8f8Wmt79T1gDWTGiLwvns+3cqgHQnLf9WPAfa9NGtY2UAYWO4R4CSPDLEysWR3kS
+kmLB0zNxKZUdt+SbWBeq4qKQfH1QqYPPFcbpoQdbOsd8hJH5iG7x7ZTea8rU7u9l
+Oa0UQLg0b+B8x8V16uNiN/1O3S9Bcd2b9wNIHg1HNBZY/XkLoGlnynKRwKfZHFxX
+o+vUJZhxyvgdQXsrnz5UZy/qtGGluhJBPeBCxO2tdZ6QhQpq7G88LyoFM+fhdfME
+aiRn22TtCMr0SHFQb3rofg7mluuKCaAeQfwYqDdUoCoiCb8so1djyF3R5epVrB4f
+SPsInRykJJ1RDn4e6rJXbr9LCnql9wCT8ii2L6vRNm8NmQk+HuS8puphzdAJ4SR+
+VQDcVOeq
+=hR87
 -----END PGP SIGNATURE-----

@@ -1,0 +1,128 @@
+--- a/nginx/ngx_http_js_module.c
++++ b/nginx/ngx_http_js_module.c
+@@ -3304,7 +3304,16 @@
+
+         ctx->status = ngx_http_send_response(r, status, NULL, &cv);
+
+-        if (ctx->status == NGX_ERROR) {
++        /* A failed client write is not a JavaScript or output filter error.
++         * Let the core terminate the main request without a second response.
++         * It preserves the original status when bytes were already sent. */
++        if (ctx->status == NGX_ERROR && r == r->main
++            && r->connection->error && r->connection->write->error
++            && !r->connection->timedout)
++        {
++            ctx->status = NGX_HTTP_CLIENT_CLOSED_REQUEST;
++
++        } else if (ctx->status == NGX_ERROR) {
+             njs_vm_internal_error(vm, "failed to send response");
+             return NJS_ERROR;
+         }
+@@ -7238,7 +7247,16 @@
+
+         ctx->status = ngx_http_send_response(r, status, NULL, &cv);
+
+-        if (ctx->status == NGX_ERROR) {
++        /* A failed client write is not a JavaScript or output filter error.
++         * Let the core terminate the main request without a second response.
++         * It preserves the original status when bytes were already sent. */
++        if (ctx->status == NGX_ERROR && r == r->main
++            && r->connection->error && r->connection->write->error
++            && !r->connection->timedout)
++        {
++            ctx->status = NGX_HTTP_CLIENT_CLOSED_REQUEST;
++
++        } else if (ctx->status == NGX_ERROR) {
+             return JS_ThrowInternalError(cx, "failed to send response");
+         }
+
+--- a/nginx/ngx_js_shared_dict.c
++++ b/nginx/ngx_js_shared_dict.c
+@@ -20,7 +20,7 @@
+     ngx_rbtree_node_t      sentinel_expire;
+
+     unsigned               dirty:1;
+-    unsigned               writing:1;
++    ngx_pid_t              writer;
+ } ngx_js_dict_sh_t;
+
+
+@@ -2544,18 +2544,28 @@
+
+     ngx_rwlock_wlock(&dict->sh->rwlock);
+
++    /* Check the owner before dirty: the previous writer may have died
++     * between rendering the snapshot and renaming the temporary file. */
++    if (dict->sh->writer) {
++        if (kill(dict->sh->writer, 0) != -1 || ngx_errno != NGX_ESRCH) {
++            ngx_rwlock_unlock(&dict->sh->rwlock);
++            ngx_destroy_pool(pool);
++            return NGX_AGAIN;
++        }
++
++        ngx_log_error(NGX_LOG_WARN, log, 0,
++                      "recovering shared dict snapshot after writer %P exited",
++                      dict->sh->writer);
++        dict->sh->writer = 0;
++        dict->sh->dirty = 1;
++    }
++
+     if (!dict->sh->dirty) {
+         ngx_rwlock_unlock(&dict->sh->rwlock);
+         ngx_destroy_pool(pool);
+         return NGX_OK;
+     }
+
+-    if (dict->sh->writing) {
+-        ngx_rwlock_unlock(&dict->sh->rwlock);
+-        ngx_destroy_pool(pool);
+-        return NGX_AGAIN;
+-    }
+-
+     ngx_rwlock_downgrade(&dict->sh->rwlock);
+
+     NGX_CHB_CTX_INIT(&chain, pool);
+@@ -2568,7 +2578,7 @@
+         return rc;
+     }
+
+-    dict->sh->writing = 1;
++    dict->sh->writer = ngx_pid;
+     dict->sh->dirty = 0;
+
+     ngx_rwlock_unlock(&dict->sh->rwlock);
+@@ -2640,8 +2650,9 @@
+         goto error;
+     }
+
+-    /* no lock required */
+-    dict->sh->writing = 0;
++    ngx_rwlock_wlock(&dict->sh->rwlock);
++    dict->sh->writer = 0;
++    ngx_rwlock_unlock(&dict->sh->rwlock);
+     ngx_destroy_pool(pool);
+
+     return NGX_OK;
+@@ -2657,9 +2668,10 @@
+
+     ngx_destroy_pool(pool);
+
+-    /* no lock required */
+-    dict->sh->writing = 0;
++    ngx_rwlock_wlock(&dict->sh->rwlock);
++    dict->sh->writer = 0;
+     dict->sh->dirty = 1;
++    ngx_rwlock_unlock(&dict->sh->rwlock);
+
+     return NGX_ERROR;
+ }
+@@ -2874,8 +2886,8 @@
+
+     for (dict = jmcf->dicts; dict != NULL; dict = dict->next) {
+
+-        if (!dict->sh->dirty || !dict->state_file.data) {
++        if ((!dict->sh->dirty && !dict->sh->writer) || !dict->state_file.data) {
+             continue;
+         }
+
+         ngx_add_timer(&dict->save_event, 1000);

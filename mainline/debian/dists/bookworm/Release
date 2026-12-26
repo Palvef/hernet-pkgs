@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: bookworm
 Components: main
-Date: Sat, 26 Dec 2026 01:44:01 +0000
+Date: Sat, 26 Dec 2026 01:49:08 +0000
 Label: Hernet Packages
 Origin: Hernet Packages
 Suite: bookworm
 MD5Sum:
- 5fbdd3d0c602ff4a5089d99a7f37c8c1            60320 main/binary-amd64/Packages
- 2bc8a442fc1b3dd90aafc787a74edf62            15830 main/binary-amd64/Packages.gz
+ 41af0fafda415efcd4e7b6048054e4ef            69133 main/binary-amd64/Packages
+ aed240d1a1b0663e59d847d73d477489            18020 main/binary-amd64/Packages.gz
 SHA1:
- 4bf94fa8396bf3b40d12da758c5f3a59f73a41d0            60320 main/binary-amd64/Packages
- 7f210ea5f601818e1889d7a5970d1d626221dda1            15830 main/binary-amd64/Packages.gz
+ 62b28539b08366247a7a5e056cc11b920f184460            69133 main/binary-amd64/Packages
+ 993d2a6cb4316ef45f1891078dcd4734286c906c            18020 main/binary-amd64/Packages.gz
 SHA256:
- 814cd72265616ed42bdf63b1ee96e21c038bca29aa1c860b5b92c3f6841b5d89            60320 main/binary-amd64/Packages
- 341956dfd31aa53d9507f2ad23df43d149236adc16f84f09b7b6f634859db306            15830 main/binary-amd64/Packages.gz
+ 649aaa2231cd27e7865e5cccb0dd51aef43b3b74abb5c88a3598e13367d3b6d0            69133 main/binary-amd64/Packages
+ 351195fbc262fbc7639baaac2f5313e2f63a6e84416746d661b53699a41e7412            18020 main/binary-amd64/Packages.gz
 SHA512:
- 5ef23d1e4c9cc9593d859b48bab0a707e60b5deb0137d72275ca45f43bd6d8d3c9deb50c8cd215a0c00adb965f3cc2d0e9e9cb991000f5f8b4ae28d725b96bb7            60320 main/binary-amd64/Packages
- 39da983c5e17a971fa270ed59e8bfdfe416d164b669877edbf55602764a848ec92efd221d028acdc2be5bba1f4f789a4d9321b43420e95ce01eb793f332a7646            15830 main/binary-amd64/Packages.gz
+ 686bc569cb4c238a64670cd79ac35b4a042e3efbb42cad00558e6cded13dafd65158a5eb8ebe4de43bf813793f5bb4a52d363d7c13674dd756df4e3458f6e32f            69133 main/binary-amd64/Packages
+ 056c57014df18a02f17038eb21b35c84dd59e827ba1fb8396ba74c0dac1507e82b007c95833399f3567cec5a36bb8bf58d976b75f2c78cc1cbe4808fb7d515af            18020 main/binary-amd64/Packages.gz
