@@ -17,6 +17,8 @@ python3 /repo/scripts/fetch_sources.py /work/sources
 export SOURCE_DATE_EPOCH=$(git -C /work/sources/njs show -s --format=%ct HEAD)
 python3 /repo/scripts/patch_njs_stream_guard.py /work/sources/njs
 (cd /work/sources/njs && git diff > /out/njs-stream-guard.patch)
+git -C /work/sources/njs apply /repo/patches/njs-response-state.patch
+cp /repo/patches/njs-response-state.patch /out/
 python3 /repo/scripts/patch_geoip_cache.py /work/sources/ngx_http_geoip2_module
 (cd /work/sources/ngx_http_geoip2_module && git diff > /out/geoip2-cache.patch)
 # Link the same OpenResty runtime whose headers enable thread recycling.
@@ -46,6 +48,7 @@ apt-get install -y --no-install-recommends /out/*.deb
 export HA_MODULE_DIR="/usr/lib/nginx/ha-modules/active"
 touch /work/MODULES_READY
 python3 /repo/tests/runtime-smoke.py > /out/runtime-smoke.txt 2>&1
+python3 /repo/tests/response-state.py 2>&1 | tee /out/response-state.txt
 python3 /repo/tests/stream-guard.py > /out/stream-guard.txt 2>&1
 python3 /repo/tests/rsync-queue.py > /out/rsync-queue.txt 2>&1
 python3 /repo/tests/geoip2-live.py --module-dir "$HA_MODULE_DIR" --empty /repo/tests/fixtures/empty.mmdb --populated /repo/tests/fixtures/populated.mmdb > /out/geoip2-live.txt 2>&1

@@ -31,8 +31,9 @@ for name,files in groups.items():
  (root/'DEBIAN').mkdir()
  (root/'DEBIAN/control').write_text(f'Package: {name}\nVersion: {version}\nArchitecture: amd64\nMaintainer: Palvef <packages@palve.moe>\nDepends: {dep}\nDescription: Hernet Packages patched modules for official NGINX mainline\n')
  docs=root/('usr/share/doc/'+name); docs.mkdir(parents=True)
- (docs/'source-manifest.json').write_text(json.dumps(dict(sources=lock,nginx_package_version=pv,distribution=rel,module_entry_directory=MODULE_ENTRY_DIRECTORY if files else None,patches=['njs-stream-byte-guard','geoip2-cache-valid-source','geoip2-http-log-to-post-read-binary','geoip2-http-post-read-continue-source']),indent=2)+'\n')
+ (docs/'source-manifest.json').write_text(json.dumps(dict(sources=lock,nginx_package_version=pv,distribution=rel,module_entry_directory=MODULE_ENTRY_DIRECTORY if files else None,patches=['njs-stream-byte-guard','njs-response-state','geoip2-cache-valid-source','geoip2-http-log-to-post-read-binary','geoip2-http-post-read-continue-source']),indent=2)+'\n')
  shutil.copy2('/out/njs-stream-guard.patch',docs/'njs-stream-guard.patch')
+ shutil.copy2('/out/njs-response-state.patch',docs/'njs-response-state.patch')
  shutil.copy2('/out/geoip2-patch.json',docs/'geoip2-patch.json')
  shutil.copy2('/out/geoip2-cache.patch',docs/'geoip2-cache.patch')
  for source in Path('/work/sources').iterdir():
